@@ -1,0 +1,28 @@
+{
+  "id": "base.stopwatch",
+  "name": "card.base.stopwatch.name",
+  "cardTypes": [
+    "Item",
+    "Artifact"
+  ],
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "pointValue": 5,
+  "deckId": "MainDeck",
+  "description": "card.base.stopwatch.description",
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "Distance": 1,
+        "DanmakuLimit": 2
+      }
+    }
+  ],
+  "copiesBySeason": {
+    "Winter": 1
+  }
+}

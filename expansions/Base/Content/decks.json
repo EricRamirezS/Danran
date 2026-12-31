@@ -1,0 +1,28 @@
+[
+  {
+    "deckId": "MainDeck",
+    "displayName": "deck.base.main.name",
+    "deckType": "Standard",
+    "discardDeckId": "MainDiscardPile"
+  },
+  {
+    "deckId": "MainDiscardPile",
+    "displayName": "deck.base.main_discard.name",
+    "deckType": "Standard",
+    "isDeckFaceUp": true,
+    "isGameStateDeck": false
+  },
+  {
+    "deckId": "IncidentDeck",
+    "displayName": "deck.base.incident.name",
+    "deckType": "Incident",
+    "discardDeckId": "IncidentDiscardPile"
+  },
+  {
+    "deckId": "IncidentDiscardPile",
+    "displayName": "deck.base.incident_discard.name",
+    "deckType": "Standard",
+    "isDeckFaceUp": true,
+    "isGameStateDeck": false
+  }
+]

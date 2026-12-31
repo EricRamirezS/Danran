@@ -1,0 +1,9 @@
+{
+  "backgrounds": [
+    { "file": "backgrounds/hall.jpg", "air": "dust", "fade": 1.6 },
+    { "when": {"season": "Spring"}, "file": "backgrounds/spring.jpg", "air": "petals", "fade": 1.6 },
+    { "when": {"season": "Summer"}, "file": "backgrounds/summer.jpg", "air": "fireflies", "fade": 1.6 },
+    { "when": {"season": "Autumn"}, "file": "backgrounds/autumn.jpg", "air": "leaves", "fade": 1.6 },
+    { "when": {"season": "Winter"}, "file": "backgrounds/winter.jpg", "air": "snow", "fade": 1.6 }
+  ]
+}

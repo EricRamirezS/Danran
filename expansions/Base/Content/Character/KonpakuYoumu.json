@@ -1,0 +1,85 @@
+{
+  "id": "base.youmu",
+  "name": "character.base.youmu.name",
+  "shortName": "character.base.youmu.short_name",
+  "description": "character.base.youmu.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.youmu.extra_attack",
+      "displayText": "ability.base.youmu.extra_attack",
+      "abilityType": "Triggered",
+      "triggerEvent": "CardPlayed",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "Composite",
+        "parameters": {
+          "operator": "AND"
+        },
+        "subRequirements": [
+          {
+            "requirementType": "EventParticipantIsSelf",
+            "parameters": {
+              "role": "actor"
+            }
+          },
+          {
+            "requirementType": "EventCardIsType",
+            "parameters": {
+              "cardType": "Danmaku"
+            }
+          },
+          {
+            "requirementType": "AdditionalAttackTargetExists"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "effectType": "core.attackadditionaltarget"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.youmu.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.youmu.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.applymodifier",
+            "params": {
+              "modifierKey": "IgnoresRange",
+              "modifierValue": "true",
+              "duration": "UntilControllerTurn"
+            }
+          },
+          {
+            "effectType": "core.attack",
+            "params": {
+              "ignoreRange": "true"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.youmu.group.second",
+        "effects": [
+          {
+            "effectType": "core.attack",
+            "params": {
+              "ignoreRange": "true",
+              "distinct": "true",
+              "slot": "second",
+              "prompts": { "target": "spell.base.youmu.prompt.second" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

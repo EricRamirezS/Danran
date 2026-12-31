@@ -1,0 +1,75 @@
+{
+  "id": "base.true_phantasm_boss",
+  "roleType": "ExtraBoss",
+  "roleName": "role.base.true_phantasm_boss.name",
+  "description": "role.base.true_phantasm_boss.description",
+  "copies": 1,
+  "players": 0,
+  "season": "Winter",
+  "team": "extraboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "MaxLife": 1
+      }
+    },
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.true_phantasm_boss.mastermind",
+        "displayText": "role.base.true_phantasm_boss.mastermind",
+        "trigger": "TurnStarting",
+        "isOptional": true,
+        "triggerRequirement": {
+          "requirementType": "Composite",
+          "parameters": {
+            "operator": "AND"
+          },
+          "subRequirements": [
+            {
+              "requirementType": "EventParticipantIsSelf",
+              "parameters": {
+                "role": "actor"
+              }
+            },
+            {
+              "requirementType": "IncidentIsActive"
+            }
+          ]
+        },
+        "effects": [
+          {
+            "effectType": "core.resolveincident"
+          },
+          {
+            "effectType": "core.scryandreorder",
+            "params": {
+              "count": "3",
+              "deck": "IncidentDeck"
+            }
+          },
+          {
+            "effectType": "core.skipstep",
+            "params": {
+              "phase": "base.incident"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "base.patchouli",
+  "name": "character.base.patchouli.name",
+  "shortName": "character.base.patchouli.short_name",
+  "description": "character.base.patchouli.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.patchouli.hand_size",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": {
+            "MaxHandSize": 3
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.patchouli.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.patchouli.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.drawcards",
+            "params": {
+              "count": "2",
+              "target": "self"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

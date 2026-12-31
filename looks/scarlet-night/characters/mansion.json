@@ -1,0 +1,7 @@
+{
+  "groups": { "mansion": ["base.remilia", "base.sakuya", "base.patchouli", "base.meiling"] },
+  "shots": [
+    // For anybody of the group, unless another entry names the character itself.
+    { "when": { "group": "mansion" }, "shape": "bat", "pattern": "ring", "colors": ["#ff3d55", "#b3123a", "#ffb0a0"], "count": 30 }
+  ]
+}

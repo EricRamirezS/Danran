@@ -1,0 +1,24 @@
+{
+  "id": "base.anti_heroine",
+  "roleType": "StageBoss",
+  "roleName": "role.base.anti_heroine.name",
+  "description": "role.base.anti_heroine.description",
+  "copies": 1,
+  "players": 5,
+  "season": "Autumn",
+  "team": "stageboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "AtLeastOne",
+        "excludeSelf": true
+      },
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  }
+}

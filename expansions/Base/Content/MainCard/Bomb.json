@@ -1,0 +1,57 @@
+{
+  "id": "base.bomb",
+  "name": "card.base.bomb.name",
+  "cardTypes": [
+    "Invocation"
+  ],
+  "pointValue": 4,
+  "deckId": "MainDeck",
+  "isSplitCard": true,
+  "secondaryCardTypes": [
+    "Reaction"
+  ],
+  "description": "card.base.bomb.description",
+  "secondaryDescription": "card.base.bomb.secondary_description",
+  "copiesBySeason": {
+    "Summer": 1,
+    "Spring": 1,
+    "Autumn": 1,
+    "Winter": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.activatespellcard"
+    }
+  ],
+  "secondaryPlayRequirements": [
+    {
+      "requirementType": "TriggerReason",
+      "parameters": {
+        "reason": "CardPlayed"
+      }
+    },
+    {
+      "requirementType": "TriggerNotSelf"
+    },
+    {
+      "requirementType": "CanCancelCardType",
+      "parameters": {
+        "canCancelCardTypes": [
+          "Danmaku",
+          "SpellCardActivation"
+        ]
+      }
+    }
+  ],
+  "secondaryEffects": [
+    {
+      "effectType": "core.cancelcard",
+      "parameters": {
+        "targetType": [
+          "Danmaku",
+          "SpellCardActivation"
+        ]
+      }
+    }
+  ]
+}

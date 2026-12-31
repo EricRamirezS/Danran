@@ -1,0 +1,7 @@
+{
+  "events": [
+    // "add" plays beside what the game plays already.
+    { "on": "attack.avoided", "when": { "group": "mansion" }, "add": true, "play": { "animation": "bats.leave" } },
+    { "on": "character.defeated", "when": { "character": "base.remilia" }, "add": true, "play": { "animation": "bats.leave" } }
+  ]
+}

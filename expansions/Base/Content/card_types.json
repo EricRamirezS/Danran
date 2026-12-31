@@ -1,0 +1,88 @@
+[
+  {
+    "cardType": "Action",
+    "requirements": [
+      {
+        "requirementType": "MainStepPlay"
+      }
+    ]
+  },
+  {
+    "cardType": "Reaction",
+    "requirements": [
+      {
+        "requirementType": "Composite",
+        "parameters": {
+          "operator": "OR"
+        },
+        "subRequirements": [
+          {
+            "requirementType": "InReactionWindow"
+          },
+          {
+            "requirementType": "Composite",
+            "parameters": {
+              "operator": "NOT"
+            },
+            "subRequirements": [
+              {
+                "requirementType": "StackIsEmpty"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cardType": "Danmaku",
+    "requirements": [
+      {
+        "requirementType": "DanmakuLimit"
+      }
+    ]
+  },
+  {
+    "cardType": "Item",
+    "requirements": [
+      {
+        "requirementType": "MainStepPlay"
+      }
+    ]
+  },
+  {
+    "cardType": "Invocation",
+    "requirements": [
+      {
+        "requirementType": "InvocationRequirements"
+      }
+    ]
+  },
+  {
+    "cardType": "Dodge",
+    "requirements": [
+      {
+        "requirementType": "CauseAvoidable"
+      }
+    ]
+  },
+  {
+    "cardType": "Powerup",
+    "itemBehavior": {
+      "limit": 0,
+      "discardOnHit": true
+    }
+  },
+  {
+    "cardType": "Defense",
+    "itemBehavior": {
+      "limit": 1
+    }
+  },
+  {
+    "cardType": "Artifact",
+    "itemBehavior": {
+      "limit": 1
+    }
+  }
+]

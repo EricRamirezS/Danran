@@ -1,0 +1,89 @@
+{
+  "events": [
+    { "on": "spellcard.activated", "when": {"character": "base.suika"}, "play": {"animation": "mist.comes"} },
+    { "on": "link.resolves", "when": {"owner": "base.suika", "source": "spellcard"}, "play": {"animation": "mist.lifts", "sound": "none"} },
+    { "on": "attack.begins", "when": {"owner": "base.suika", "source": "spellcard"}, "play": {"animation": "gathered.rock"} }
+  ],
+  "animations": {
+    "mist.comes": {
+      "seconds": 3.0,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "mist" },
+        { "kind": "mist", "amount": [[0, 0], [0.4, 0.92], [0.68, 0.92], [1, 0]], "run": "t * 760", "color": "#a39eaaf0" },
+        { "kind": "bullets", "at": "source", "shape": "dot", "pattern": "gathering", "from": 0.02, "to": 0.72, "count": 56, "size": 0.8, "alpha": 0.9, "colors": ["#ffb25a", "#ffe0a0", "#ffffff"] },
+        { "kind": "glow", "at": "source", "from": 0.1, "to": 0.8, "radius": [[0, 100], [0.7, 560], [1, 600]], "alpha": [[0, 0], [0.4, 0.55], [0.8, 0.55], [1, 0]], "color": "#ffc98a" }
+      ]
+    },
+    "mist.lifts": {
+      "seconds": 2.0,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "mist.lifts" },
+        { "kind": "mist", "amount": [[0, 0], [0.12, 0.95], [0.3, 0.95], [1, 0]], "run": "900 + t * 520", "color": "#a39eaaf0" },
+        { "kind": "ring", "at": "table", "from": 0.22, "to": 0.7, "radius": [[0, 60], [1, 1150]], "width": [[0, 16], [1, 2]], "alpha": [[0, 0.5], [1, 0]], "color": "#fff3dc" },
+        { "kind": "ring", "at": "table", "from": 0.34, "to": 0.82, "radius": [[0, 60], [1, 1150]], "width": [[0, 16], [1, 2]], "alpha": [[0, 0.5], [1, 0]], "color": "#fff3dc" }
+      ]
+    },
+    "gathered.rock": {
+      "seconds": 2.3,
+      "hit": 0.72,
+      "layers": [
+        { "kind": "sound", "sound": "gathers" },
+        { "kind": "bullets", "at": "source", "shape": "splinter.stone", "pattern": "gathering", "from": 0, "to": 0.46, "count": 48, "size": 0.7, "colors": ["#a87a52", "#c79a6a", "#8a6448"] },
+        { "kind": "glow", "at": "source", "from": 0.05, "to": 0.5, "radius": [[0, 30], [1, 170]], "alpha": [[0, 0], [0.5, 0.55], [1, 0.3]], "color": "#ffc98a" },
+        {
+          "kind": "shape",
+          "shape": "rock",
+          "from": 0.04,
+          "to": 0.72,
+          "along": [[0, 0], [0.6, 0], [1, 1]],
+          "ahead": [[0, 0], [0.55, -40], [0.62, -40], [1, 0]],
+          "side": [[0, 0], [0.6, 0], [0.8, -70], [1, 0]],
+          "turn": [[0, 0], [0.6, 0.5], [1, 6.5]],
+          "scale": [[0, 4], [0.5, 104], [0.6, 112], [0.8, 138], [1, 112]],
+          "alpha": 1,
+          "color": "#a87a52"
+        },
+        { "kind": "sound", "from": 0.47, "sound": "gust.low" },
+        { "kind": "sound", "from": 0.71, "sound": "boulder" },
+        { "kind": "ring", "at": "target", "from": 0.72, "to": 0.95, "radius": [[0, 30], [1, 300]], "width": [[0, 16], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ffe0b0" },
+        { "kind": "glow", "at": "target", "from": 0.72, "to": 1, "radius": [[0, 80], [0.2, 260], [1, 300]], "alpha": [[0, 0.8], [1, 0]], "color": "#ffd9a6" },
+        { "kind": "particles", "at": "target", "particles": "rubble", "from": 0.72 },
+        { "kind": "particles", "at": "target", "particles": "suika.dust", "from": 0.72 },
+        { "kind": "shake", "from": 0.72, "to": 0.95, "amount": [[0, 18], [1, 0]] }
+      ]
+    }
+  },
+  "patterns": {
+    "gathering": { "perRow": 14, "side": "sin((u + 1) * 2.917 + row * 0.6 + t * 2.4) * (11 + 3 * sin(i * 2.4)) * (1 - t)", "ahead": "cos((u + 1) * 2.917 + row * 0.6 + t * 2.4) * (8 + 3 * sin(i * 1.7)) * (1 - t)", "delay": "row * 0.12" }
+  },
+  "particles": {
+    "rubble": { "shape": "rock", "colors": ["#a87a52", "#8a6448", "#c79a6a"], "count": 26, "size": 15, "sizeSpread": 0.6, "seconds": 0.9, "speed": 520, "speedSpread": 0.6, "direction": -90, "spread": 230, "gravity": 1500, "spin": 7 },
+    "suika.dust": { "shape": "light", "colors": ["#d9c2a0"], "count": 14, "size": 90, "sizeSpread": 0.4, "seconds": 0.9, "speed": 240, "speedSpread": 0.5, "spread": 360, "alpha": 0.45 }
+  },
+  "shapes": {
+    "rock": {
+      "parts": [
+        { "points": [[1.0, 0.0], [0.723, 0.465], [0.403, 0.882], [-0.125, 0.871], [-0.668, 0.771], [-0.806, 0.237], [-0.912, -0.268], [-0.655, -0.756], [-0.118, -0.822], [0.399, -0.873], [0.757, -0.487]] },
+        { "points": [[-0.62, -0.5], [-0.05, -0.72], [0.42, -0.5], [0.2, -0.1], [-0.45, -0.05]], "color": "#ffffff3a" },
+        { "points": [[0.2, -0.1], [0.72, -0.2], [0.8, 0.3], [0.35, 0.55]], "color": "#0000002e" },
+        { "points": [[-0.45, -0.05], [0.2, -0.1], [0.35, 0.55], [-0.3, 0.72], [-0.74, 0.3]], "color": "#0000001c" },
+        { "points": [[-0.55, 0.1], [-0.38, 0.02], [-0.4, 0.2]], "color": "#00000030" },
+        { "points": [[0.42, 0.02], [0.58, 0.0], [0.5, 0.16]], "color": "#00000030" },
+        { "points": [[-0.1, 0.4], [0.08, 0.36], [0.02, 0.52]], "color": "#00000030" },
+        { "points": [[1.0, 0.0], [0.723, 0.465], [0.403, 0.882], [-0.125, 0.871], [-0.668, 0.771], [-0.806, 0.237], [-0.912, -0.268], [-0.655, -0.756], [-0.118, -0.822], [0.399, -0.873], [0.757, -0.487], [1.0, 0.0]], "width": 0.06, "color": "#4a3020" },
+        { "points": [[-0.45, -0.05], [0.2, -0.1], [0.35, 0.55]], "width": 0.04, "color": "#4a3020" },
+        { "points": [[0.2, -0.1], [0.42, -0.5]], "width": 0.04, "color": "#4a3020" }
+      ]
+    },
+    "splinter.stone": { "parts": [{"points": [[0.9, 0.0], [0.561, 0.547], [-0.2, 0.682], [-0.811, 0.304], [-0.811, -0.304], [-0.2, -0.682], [0.561, -0.547]]}, {"points": [[0.9, 0.0], [0.561, 0.547], [-0.2, 0.682], [-0.811, 0.304], [-0.811, -0.304], [-0.2, -0.682], [0.561, -0.547], [0.9, 0.0]], "width": 0.14, "color": "#4a3020"}] }
+  },
+  "sounds": {
+    "mist": { "files": ["audio/sfx/mist.ogg"], "pitch": [0.98, 1.02] },
+    "mist.lifts": { "files": ["audio/sfx/mist-lifts.ogg"], "pitch": [0.98, 1.02] },
+    "gathers": { "files": ["audio/sfx/gathers.ogg"], "pitch": [0.98, 1.02] },
+    "boulder": { "files": ["audio/sfx/boulder.ogg"], "volume": 0.8, "pitch": [0.98, 1.02] },
+    "gust.low": { "files": ["audio/sfx/gust.ogg"], "volume": 0.45, "pitch": [0.66, 0.7] }
+  }
+}

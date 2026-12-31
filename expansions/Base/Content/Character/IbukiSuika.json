@@ -1,0 +1,52 @@
+{
+  "id": "base.suika",
+  "name": "character.base.suika.name",
+  "shortName": "character.base.suika.short_name",
+  "description": "character.base.suika.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.suika.range_and_danmaku",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": {
+            "Range": 1,
+            "DanmakuLimit": 1
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.suika.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.suika.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "base.gathering_and_dissipating",
+            "params": {
+              "chooseNumber": "distance",
+              "numberMin": "1",
+              "numberMax": "5",
+              "prompts": { "distance": "spell.base.suika.prompt.distance" },
+              "previewsAtDeclaration": "true"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

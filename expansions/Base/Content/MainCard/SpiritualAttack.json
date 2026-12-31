@@ -1,0 +1,21 @@
+{
+  "id": "base.spiritual_attack",
+  "name": "card.base.spiritual_attack.name",
+  "cardTypes": [
+    "Invocation"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.spiritual_attack.description",
+  "copiesBySeason": {
+    "Summer": 1,
+    "Spring": 2,
+    "Autumn": 2,
+    "Winter": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.activatespellcard"
+    }
+  ]
+}

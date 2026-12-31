@@ -1,0 +1,93 @@
+{
+  "id": "base.meiling",
+  "name": "character.base.meiling.name",
+  "shortName": "character.base.meiling.short_name",
+  "description": "character.base.meiling.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.meiling.hand_size",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.conditionalmodifier",
+          "params": {
+            "condition": { "type": "NotYourTurn" },
+            "modifiers": { "MaxHandSize": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "abilityId": "base.meiling.skip_turn",
+      "displayText": "ability.base.meiling.skip_turn",
+      "abilityType": "Triggered",
+      "triggerEvent": "TurnStarting",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": { "role": "actor" }
+      },
+      "playRequirements": [
+        {
+          "requirementType": "Composite",
+          "parameters": { "operator": "NOT" },
+          "subRequirements": [
+            { "requirementType": "SkippedLastTurn" }
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.skipnextturn",
+          "params": { "target": "self" }
+        }
+      ]
+    },
+    {
+      "abilityId": "base.meiling.draw_on_skip",
+      "displayText": "ability.base.meiling.draw_on_skip",
+      "abilityType": "Triggered",
+      "triggerEvent": "TurnSkipped",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": { "role": "actor" }
+      },
+      "effects": [
+        {
+          "effectType": "core.drawcards",
+          "params": { "count": "4" }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.meiling.name",
+    "spellCardType": "Reaction",
+    "canBeCanceled": true,
+    "description": "spell.base.meiling.description",
+    "triggerEvent": "AttackDeclared",
+    "triggerRequirement": {
+      "requirementType": "EventParticipantIsOther",
+      "parameters": { "role": "actor" }
+    },
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.drawcards",
+            "params": { "count": "2", "target": "self" }
+          },
+          {
+            "effectType": "core.attack",
+            "params": {
+              "ignoreRange": "true",
+              "target": "source"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "base.focus",
+  "name": "card.base.focus.name",
+  "cardTypes": [
+    "Item",
+    "Defense"
+  ],
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.focus.description",
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "Distance": 2
+      }
+    }
+  ],
+  "copiesBySeason": {
+    "Autumn": 1,
+    "Summer": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "base.byakuren",
+  "name": "character.base.byakuren.name",
+  "shortName": "character.base.byakuren.short_name",
+  "description": "character.base.byakuren.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.byakuren.retaliation",
+      "displayText": "ability.base.byakuren.retaliation",
+      "abilityType": "Triggered",
+      "triggerEvent": "AttackDeclared",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsOther",
+        "parameters": {
+          "role": "actor"
+        }
+      },
+      "effects": [
+        {
+          "effectType": "core.discardcardoftypecost",
+          "params": {
+            "type": "Danmaku"
+          }
+        },
+        {
+          "effectType": "core.attack",
+          "params": {
+            "ignoreRange": "true",
+            "target": "source"
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.byakuren.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.byakuren.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.applymodifier",
+            "params": {
+              "modifiers": [ { "Range": 5 }, { "Distance": 5 } ],
+              "duration": "UntilControllerTurn"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

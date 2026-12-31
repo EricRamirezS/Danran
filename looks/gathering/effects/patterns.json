@@ -1,0 +1,25 @@
+{
+  "patterns": {
+    "fan": { "perRow": 7, "side": "u * 5.6 * sin(pi * min(1, t*.95 + .03))" },
+    "spiral": { "perRow": 4, "side": "sin(t*8 + (u+1)*2.356 + row*.35) * 3.8 * min(1, t*4) * min(1, max(0, (1-t)/.3))" },
+    "wall": { "perRow": 8, "side": "(u + .14*sign(row%2 - .5)) * 5.3 * min(1, t*4) * min(1, max(0, (1-t)/.3))" },
+    "burst": { "perRow": 6, "side": "u * 5.1 * (1.35 - abs(t - .45)) * min(1, t*4) * min(1, max(0, (1-t)/.3))", "ahead": "-abs(u) * 1.8" },
+    "cross": { "perRow": 4, "side": "sign(i%2 - .5) * (4.6*cos(t*9 + row*.2) + sign(u) * .7) * min(1, t*4) * min(1, max(0, (1-t)/.3))" },
+    "ring": {
+      "perRow": 14,
+      "side": "sin((u+1)*2.917 + t*3 + row) * 3.2 * min(1, t*4) * min(1, max(0, (1-t)/.3))",
+      "ahead": "cos((u+1)*2.917 + t*3 + row) * 3.2 * min(1, t*4) * min(1, max(0, (1-t)/.3))"
+    },
+    "bloom": {
+      "perRow": 20,
+      "side": "sin((u+1)*2.985 + t*1.4 + row*.6) * 5.1 * (.42 + .3*abs(cos((u+1)*7.46))) * min(1, t*4) * min(1, max(0, (1-t)/.3))",
+      "ahead": "cos((u+1)*2.985 + t*1.4 + row*.6) * 5.1 * (.42 + .3*abs(cos((u+1)*7.46))) * min(1, t*4) * min(1, max(0, (1-t)/.3))"
+    },
+    "unfold": {
+      "perRow": 24,
+      "side": "sin((u+1)*2.985 + t*1.1 + row*.6) * 17 * (.5 + .3*abs(cos((u+1)*7.46))) * min(1, t*3)",
+      "ahead": "cos((u+1)*2.985 + t*1.1 + row*.6) * 12.5 * (.5 + .3*abs(cos((u+1)*7.46))) * min(1, t*3)"
+    },
+    "lance": { "perRow": 1, "side": "0", "delay": "i*.05" }
+  }
+}

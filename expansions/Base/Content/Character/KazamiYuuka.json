@@ -1,0 +1,55 @@
+{
+  "id": "base.yuuka",
+  "name": "character.base.yuuka.name",
+  "shortName": "character.base.yuuka.short_name",
+  "description": "character.base.yuuka.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.yuuka.bloom",
+      "displayText": "ability.base.yuuka.bloom",
+      "abilityType": "Triggered",
+      "triggerEvent": "DamageDealt",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "Composite",
+        "parameters": {
+          "operator": "AND"
+        },
+        "subRequirements": [
+          {
+            "requirementType": "EventParticipantIsSelf",
+            "parameters": {
+              "role": "actor"
+            }
+          },
+          {
+            "requirementType": "EventParticipantIsOther",
+            "parameters": {
+              "role": "subject"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "effectType": "core.drawcards",
+          "parameters": {
+            "count": "1",
+            "target": "Self"
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.yuuka.name",
+    "spellCardType": "Action",
+    "description": "spell.base.yuuka.description",
+    "effects": [
+      {
+        "effectType": "core.attackallplayers"
+      }
+    ]
+  }
+}

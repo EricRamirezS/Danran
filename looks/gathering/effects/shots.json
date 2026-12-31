@@ -1,0 +1,6 @@
+{
+  "shots": [
+    { "shape": "orb", "pattern": "fan", "colors": ["#ffc98f", "#ffffff"], "count": 34 },
+    { "when": {"source": "spellcard"}, "shape": "orb", "pattern": "fan", "colors": ["#ffc98f", "#ffffff"], "count": 54 }
+  ]
+}

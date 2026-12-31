@@ -1,0 +1,76 @@
+{
+  "id": "base.futo",
+  "name": "character.base.futo.name",
+  "shortName": "character.base.futo.short_name",
+  "description": "character.base.futo.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.futo.keep_powerups",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.damagerule",
+          "params": {
+            "skipDiscardOnHit": true
+          }
+        }
+      ]
+    },
+    {
+      "abilityId": "base.futo.item_avoid",
+      "displayText": "ability.base.futo.item_avoid",
+      "abilityType": "Triggered",
+      "triggerEvent": "AttackDeclared",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": {
+          "role": "subject"
+        }
+      },
+      "playRequirements": [
+        {
+          "requirementType": "CauseAvoidable"
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.discardequippeditemcost"
+        },
+        {
+          "effectType": "core.evade"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.futo.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.futo.description",
+    "groups": [
+      {
+        "isOptional": true,
+        "displayText": "spell.base.futo.group.swap",
+        "effects": [
+          {
+            "effectType": "core.swaphand",
+            "params": {
+              "targets": [ "another", "another" ],
+              "prompts": { "target": "spell.base.futo.prompt.swap" }
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

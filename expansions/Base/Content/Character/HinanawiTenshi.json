@@ -1,0 +1,37 @@
+{
+  "id": "base.tenshi",
+  "name": "character.base.tenshi.name",
+  "shortName": "character.base.tenshi.short_name",
+  "description": "character.base.tenshi.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.tenshi.draw",
+      "displayText": "ability.base.tenshi.draw",
+      "abilityType": "Passive",
+      "effects": [
+        { "effectType": "core.modifier", "params": { "MayLifeLossExtraDraw": 1 } }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.tenshi.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.tenshi.description",
+    "groups": [
+      {
+        "effects": [
+          { "effectType": "core.gainlife" },
+          {
+            "effectType": "base.sword_of_swagger",
+            "params": {
+              "target": "another",
+              "prompts": { "target": "spell.base.tenshi.prompt.target" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

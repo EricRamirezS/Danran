@@ -1,0 +1,51 @@
+{
+  "id": "base.eirin",
+  "name": "character.base.eirin.name",
+  "shortName": "character.base.eirin.short_name",
+  "description": "character.base.eirin.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.eirin.on_behalf",
+      "displayText": "ability.base.eirin.on_behalf",
+      "abilityType": "Passive",
+      "effects": [
+        { "effectType": "core.modifier", "params": { "PlayOnBehalfCardTypes": [ "Reaction", "Item", "Healing" ] } }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.eirin.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.eirin.description",
+    "groups": [
+      {
+        "effects": [
+          { "effectType": "core.gainlife" }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.eirin.group.heal",
+        "effects": [
+          {
+            "effectType": "core.gainlife",
+            "params": {
+              "target": "another",
+              "prompts": { "target": "spell.base.eirin.prompt.heal" }
+            },
+            "requirement": { "requirementType": "TargetHasMissingLife" }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.eirin.group.attack",
+        "effects": [
+          { "effectType": "core.attack" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "base.heroine",
+  "roleType": "Heroine",
+  "roleName": "role.base.heroine.name",
+  "description": "role.base.heroine.description",
+  "copies": 1,
+  "players": 4,
+  "isRevealedOnSetup": true,
+  "startsTurnOrder": true,
+  "season": "Summer",
+  "team": "protagonist",
+  "condition": {
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "ExtraBoss",
+        "quantity": "All"
+      }
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "MaxLife": 1,
+        "MaxHandSize": 1
+      }
+    }
+  ]
+}

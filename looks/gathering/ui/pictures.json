@@ -1,0 +1,15 @@
+{
+  "pictures": [
+    { "slot": "seat.skips", "file": "ui/ice.webp" },
+    { "slot": "ui.logo", "file": "ui/logo.png" },
+    { "slot": "ui.source", "file": "ui/danmaku.png" },
+    { "slot": "ui.band", "file": "ui/band.webp" },
+    { "slot": "ui.edge", "file": "ui/side.webp" },
+    { "slot": "ui.paper", "file": "ui/washi.webp" },
+    { "slot": "ui.brush", "file": "ui/brush-moss.webp" },
+    { "slot": "ui.brush", "when": {"kind": ["go", "pass"]}, "file": "ui/brush-persimmon.webp" },
+    { "slot": "ui.brush", "when": {"kind": "off"}, "file": "ui/brush-ash.webp" },
+    { "slot": "ui.turn", "file": "ui/brush-persimmon.webp" },
+    { "slot": "ui.turn", "when": {"on": "table", "mine": "false"}, "file": "ui/brush-moss.webp" }
+  ]
+}

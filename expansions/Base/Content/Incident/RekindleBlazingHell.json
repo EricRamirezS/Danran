@@ -1,0 +1,16 @@
+{
+  "id": "base.rekindle_blazing_hell",
+  "name": "card.base.rekindle_blazing_hell.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.rekindle_blazing_hell.description",
+  "copiesBySeason": { "Summer": 1 },
+  "onManifestEffects": [
+    { "effectType": "core.drawuptohandsize", "params": { "target": "everyone" } }
+  ],
+  "onIncidentStepEffects": [
+    { "effectType": "core.drawuptohandsize", "params": { "target": "self" } }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectseason", "params": { "season": "Summer", "count": 6 } }
+  ]
+}

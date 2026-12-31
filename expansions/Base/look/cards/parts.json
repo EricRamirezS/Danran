@@ -1,0 +1,20 @@
+{
+  "cardParts": [
+    {
+      "when": { "kind": "main" },
+      "parts": {
+        "name": [21, 3.5, 65, 9], "season": [3, 2.5, 16.5, 11], "points": [86, 2, 11.5, 11.5], "illustration": [7, 13, 87, 46.5],
+        "types": [3.5, 61.5, 10.5, 30], "text": [14.5, 61.5, 72, 30], "expansion": [81, 86.5, 17, 12.5], "artist": [7, 92.7, 34, 4.8]
+      }
+    },
+    { "when": { "card": "base.grimoire" }, "parts": { "types": [3.5, 72, 10.5, 8], "text": [14.5, 72, 34, 8.5] } },
+    { "when": { "card": "base.shoot" }, "parts": { "types": [3.5, 67, 10.5, 17.8], "text": [14.5, 62, 72, 28] } },
+    {
+      "when": { "kind": "character" },
+      "parts": {
+        "name": [50, 4.5, 47, 14], "season": [2, 3, 12.5, 17.5], "illustration": [4, 4.5, 45, 91.5], "ability": [50, 19.5, 48.5, 29],
+        "spellcard": [50, 49, 47, 10], "effect": [50, 60, 41, 31], "types": [91, 64, 7.5, 23], "expansion": [2, 79.5, 12.5, 17.5], "artist": [50, 91.8, 21, 4.2]
+      }
+    }
+  ]
+}

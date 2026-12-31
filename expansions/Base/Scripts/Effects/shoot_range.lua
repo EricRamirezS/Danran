@@ -1,0 +1,2 @@
+-- Shoot's +Range (see Scripts/Protocols/shoot_range.lua): everything happens as Shoot is declared and played — the
+-- Danmaku cards are paid then, and the play carries its own Range bend. Nothing is left to do as it resolves.

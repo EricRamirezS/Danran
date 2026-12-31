@@ -1,0 +1,10 @@
+{
+  "id": "base.crisis_of_faith",
+  "name": "card.base.crisis_of_faith.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.crisis_of_faith.description",
+  "copiesBySeason": { "Autumn": 1 },
+  "onManifestEffects": [
+    { "effectType": "base.crisis_of_faith_manifest" }
+  ]
+}

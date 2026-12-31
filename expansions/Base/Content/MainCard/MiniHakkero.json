@@ -1,0 +1,54 @@
+{
+  "id": "base.mini_hakkero",
+  "name": "card.base.mini_hakkero.name",
+  "cardTypes": [
+    "Item",
+    "Artifact"
+  ],
+  "pointValue": 5,
+  "deckId": "MainDeck",
+  "description": "card.base.mini_hakkero.description",
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "Range": 3
+      }
+    },
+    {
+      "effectType": "core.activatable",
+      "params": {
+        "id": "base.mini_hakkero.activate_spell",
+        "displayText": "card.base.mini_hakkero.activate_spell",
+        "requirements": [
+          {
+            "requirementType": "SpellCardLimit"
+          },
+          {
+            "requirementType": "SpellCardTiming"
+          }
+        ],
+        "effects": [
+          {
+            "effectType": "core.discardcards",
+            "params": {
+              "count": "2",
+              "prompts": { "cards": "card.base.mini_hakkero.prompt.cost" }
+            }
+          },
+          {
+            "effectType": "core.activatespellcard"
+          }
+        ]
+      }
+    }
+  ],
+  "copiesBySeason": {
+    "Summer": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "base.graze",
+  "name": "card.base.graze.name",
+  "cardTypes": [
+    "Reaction",
+    "Dodge"
+  ],
+  "pointValue": 1,
+  "deckId": "MainDeck",
+  "description": "card.base.graze.description",
+  "copiesBySeason": {
+    "Summer": 3,
+    "Spring": 4,
+    "Autumn": 3,
+    "Winter": 4
+  },
+  "playRequirements": [
+    {
+      "requirementType": "TriggerReason",
+      "parameters": {
+        "reason": "AttackDeclared",
+        "attackTarget": "self"
+      }
+    }
+  ],
+  "onBehalf": {
+    "costs": [
+      {
+        "effectType": "core.discardcardoftypecost",
+        "params": {
+          "type": "Danmaku"
+        }
+      }
+    ]
+  },
+  "effects": [
+    {
+      "effectType": "core.evade"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "base.yukari",
+  "name": "character.base.yukari.name",
+  "shortName": "character.base.yukari.short_name",
+  "description": "character.base.yukari.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.yukari.counter_attack",
+      "displayText": "ability.base.yukari.counter_attack",
+      "abilityType": "Triggered",
+      "triggerEvent": "DodgeSucceeded",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": {
+          "role": "subject"
+        }
+      },
+      "effects": [
+        {
+          "effectType": "core.attack"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.yukari.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.yukari.description",
+    "groups": [
+      {
+        "isOptional": true,
+        "displayText": "spell.base.yukari.group.take",
+        "effects": [
+          {
+            "effectType": "core.takecardfromhand",
+            "params": {
+              "target": "another",
+              "zones": [ "hand", "items" ],
+              "look": true
+            },
+            "requirement": {
+              "requirementType": "TargetHasCards",
+              "parameters": {
+                "zones": [ "hand", "items" ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.yukari.group.attack",
+        "effects": [
+          {
+            "effectType": "core.attack",
+            "params": {
+              "target": "shared"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

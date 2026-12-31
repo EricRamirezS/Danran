@@ -1,0 +1,70 @@
+{
+  "events": [
+    { "on": "spellcard.activated", "when": {"character": "base.sakuya"}, "play": {"animation": "time.stops", "sound": "none"} },
+    { "on": "attack.begins", "when": {"owner": "base.sakuya", "source": "spellcard"}, "play": {"animation": "the.world"} }
+  ],
+  "animations": {
+    "time.stops": {
+      "seconds": 3.0,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "time.stops" },
+        { "kind": "drain", "amount": [[0, 0], [0.28, 0], [0.34, 1], [0.86, 1], [1, 0]], "color": "#e6ecff" },
+        { "kind": "hush", "amount": [[0, 0], [0.3, 1], [0.88, 1], [1, 0]] },
+        { "kind": "shape", "shape": "dial", "at": "source", "to": 0.74, "scale": [[0, 420], [0.1, 450], [1, 450]], "alpha": [[0, 0], [0.08, 0.75], [0.88, 0.75], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "shape", "shape": "hand", "at": "source", "to": 0.74, "scale": 450, "turn": "-pi / 2 + floor(min(t * 2.22, 0.8) / 0.2) * pi / 6", "alpha": [[0, 0], [0.08, 0.9], [0.88, 0.9], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "flash", "from": 0.3, "to": 0.46, "alpha": [[0, 0.45], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "ring", "at": "source", "from": 0.3, "to": 0.62, "radius": [[0, 60], [1, 1500]], "width": [[0, 30], [1, 3]], "alpha": [[0, 1], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "ring", "at": "source", "from": 0.35, "to": 0.7, "radius": [[0, 60], [1, 1500]], "width": [[0, 10], [1, 2]], "alpha": [[0, 0.7], [1, 0]], "color": "#a9b8e8" }
+      ]
+    },
+    "the.world": {
+      "seconds": 2.6,
+      "hit": 0.74,
+      "layers": [
+        { "kind": "drain", "to": 0.86, "amount": [[0, 0], [0.07, 1], [0.82, 1], [1, 0]], "color": "#e6ecff" },
+        { "kind": "hush", "amount": [[0, 0], [0.06, 1], [0.74, 1], [1, 0]] },
+        { "kind": "ring", "at": "target", "from": 0, "to": 0.2, "radius": [[0, 300], [1, 190]], "width": [[0, 1], [1, 3]], "alpha": [[0, 0], [0.5, 0.8], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "sound", "from": 0.05, "sound": "knives.appear" },
+        { "kind": "bullets", "at": "target", "shape": "blade", "pattern": "closing", "from": 0.05, "to": 0.75, "count": [[0, 1], [0.45, 24], [1, 24]], "flight": [[0, 0.1], [0.5, 0.2], [0.62, 0.2], [1, 0.667]], "size": 1.25, "colors": ["#f3f6ff", "#b9c6f0"] },
+        { "kind": "sound", "from": 0.46, "sound": "knives.fly" },
+        { "kind": "ring", "at": "target", "from": 0.74, "to": 1, "radius": [[0, 20], [1, 260]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "particles", "at": "target", "particles": "glints", "from": 0.74 },
+        { "kind": "flash", "from": 0.74, "to": 0.86, "alpha": [[0, 0.3], [1, 0]], "color": "#f3f6ff" },
+        { "kind": "shake", "from": 0.74, "to": 0.9, "amount": [[0, 9], [1, 0]] }
+      ]
+    }
+  },
+  "patterns": {
+    "closing": { "perRow": 24, "side": "sin((u + 1) * 3.0107) * (5.6 - 2 * min(t, 0.3)) * (1 - pow(max(0, (t - 0.3) / 0.7), 2))", "ahead": "-cos((u + 1) * 3.0107) * (5.6 - 2 * min(t, 0.3)) * (1 - pow(max(0, (t - 0.3) / 0.7), 2))", "delay": "0" }
+  },
+  "particles": {
+    "glints": { "shape": "dot", "colors": ["#ffffff", "#b9c6f0"], "count": 26, "size": 5, "sizeSpread": 0.5, "seconds": 0.6, "speed": 380, "speedSpread": 0.5, "spread": 360, "gravity": 500 }
+  },
+  "shapes": {
+    "dial": {
+      "parts": [
+        { "circle": [0, 0, 0.97], "width": 0.03 },
+        { "circle": [0, 0, 0.6], "width": 0.012 },
+        { "points": [[0.74, 0.0], [0.9, 0.0]], "width": 0.05 },
+        { "points": [[0.71, 0.41], [0.779, 0.45]], "width": 0.025 },
+        { "points": [[0.41, 0.71], [0.45, 0.779]], "width": 0.025 },
+        { "points": [[0.0, 0.74], [0.0, 0.9]], "width": 0.05 },
+        { "points": [[-0.41, 0.71], [-0.45, 0.779]], "width": 0.025 },
+        { "points": [[-0.71, 0.41], [-0.779, 0.45]], "width": 0.025 },
+        { "points": [[-0.74, 0.0], [-0.9, 0.0]], "width": 0.05 },
+        { "points": [[-0.71, -0.41], [-0.779, -0.45]], "width": 0.025 },
+        { "points": [[-0.41, -0.71], [-0.45, -0.779]], "width": 0.025 },
+        { "points": [[-0.0, -0.74], [-0.0, -0.9]], "width": 0.05 },
+        { "points": [[0.41, -0.71], [0.45, -0.779]], "width": 0.025 },
+        { "points": [[0.71, -0.41], [0.779, -0.45]], "width": 0.025 }
+      ]
+    },
+    "hand": { "parts": [{"points": [[-0.12, 0], [0.7, 0]], "width": 0.035}, {"circle": [0, 0, 0.05]}] }
+  },
+  "sounds": {
+    "time.stops": { "files": ["audio/sfx/time-stops.ogg"], "pitch": [0.98, 1.02] },
+    "knives.appear": { "files": ["audio/sfx/knives-appear.ogg"], "pitch": [0.98, 1.02] },
+    "knives.fly": { "files": ["audio/sfx/knives-fly.ogg"], "pitch": [0.98, 1.02] }
+  }
+}

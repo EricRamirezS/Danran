@@ -1,0 +1,158 @@
+{
+  "events": [
+    { "on": "spellcard.activated", "when": {"character": "base.patchouli"}, "play": {"animation": "five.stones"} },
+    { "on": "attack.begins", "when": {"owner": "base.patchouli", "source": "spellcard"}, "play": {"animation": "elements"} }
+  ],
+  "animations": {
+    "five.stones": {
+      "seconds": 2.5,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "lights.up" },
+        { "kind": "glow", "at": "source", "from": 0, "to": 0.8, "radius": [[0, 200], [0.3, 520], [1, 560]], "alpha": [[0, 0], [0.2, 0.5], [0.9, 0.5], [1, 0]], "color": "#c9a2ff" },
+        {
+          "kind": "shape",
+          "shape": "crystal",
+          "at": "source",
+          "from": 0,
+          "to": 0.32,
+          "side": "sin(0.0 + t * 1.664) * 470 * min(1, t * 2.0)",
+          "ahead": "cos(0.0 + t * 1.664) * 300 * min(1, t * 2.0)",
+          "turn": "-pi / 2 + 0.25 * sin(t * 9 + 0)",
+          "scale": "62 * min(1, t * 2.667) * (1 + 0.35 * pow(t, 14))",
+          "alpha": [[0, 0], [0.15, 1], [1, 1]],
+          "color": "#ff5a3c"
+        },
+        { "kind": "sound", "from": 0.32, "sound": "stone.fire" },
+        { "kind": "particles", "at": "source", "particles": "stone.fire", "from": 0.32, "side": 467.96, "ahead": -27.921 },
+        { "kind": "glow", "at": "source", "from": 0.32, "to": 0.46, "side": 467.96, "ahead": -27.921, "radius": [[0, 60], [0.2, 210], [1, 260]], "alpha": [[0, 1], [1, 0]], "color": "#ff5a3c" },
+        { "kind": "ring", "at": "source", "from": 0.32, "to": 0.48, "side": 467.96, "ahead": -27.921, "radius": [[0, 20], [1, 190]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ff5a3c" },
+        {
+          "kind": "shape",
+          "shape": "crystal",
+          "at": "source",
+          "from": 0,
+          "to": 0.4,
+          "side": "sin(1.257 + t * 2.08) * 470 * min(1, t * 2.5)",
+          "ahead": "cos(1.257 + t * 2.08) * 300 * min(1, t * 2.5)",
+          "turn": "-pi / 2 + 0.25 * sin(t * 9 + 1)",
+          "scale": "62 * min(1, t * 3.333) * (1 + 0.35 * pow(t, 14))",
+          "alpha": [[0, 0], [0.15, 1], [1, 1]],
+          "color": "#46b4ff"
+        },
+        { "kind": "sound", "from": 0.4, "sound": "stone.water" },
+        { "kind": "particles", "at": "source", "particles": "stone.water", "from": 0.4, "side": -91.091, "ahead": -294.312 },
+        { "kind": "glow", "at": "source", "from": 0.4, "to": 0.54, "side": -91.091, "ahead": -294.312, "radius": [[0, 60], [0.2, 210], [1, 260]], "alpha": [[0, 1], [1, 0]], "color": "#46b4ff" },
+        { "kind": "ring", "at": "source", "from": 0.4, "to": 0.56, "side": -91.091, "ahead": -294.312, "radius": [[0, 20], [1, 190]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#46b4ff" },
+        {
+          "kind": "shape",
+          "shape": "crystal",
+          "at": "source",
+          "from": 0,
+          "to": 0.48,
+          "side": "sin(2.513 + t * 2.496) * 470 * min(1, t * 3.0)",
+          "ahead": "cos(2.513 + t * 2.496) * 300 * min(1, t * 3.0)",
+          "turn": "-pi / 2 + 0.25 * sin(t * 9 + 2)",
+          "scale": "62 * min(1, t * 4.0) * (1 + 0.35 * pow(t, 14))",
+          "alpha": [[0, 0], [0.15, 1], [1, 1]],
+          "color": "#5fd06a"
+        },
+        { "kind": "sound", "from": 0.48, "sound": "stone.wood" },
+        { "kind": "particles", "at": "source", "particles": "stone.wood", "from": 0.48, "side": -449.439, "ahead": 87.763 },
+        { "kind": "glow", "at": "source", "from": 0.48, "to": 0.62, "side": -449.439, "ahead": 87.763, "radius": [[0, 60], [0.2, 210], [1, 260]], "alpha": [[0, 1], [1, 0]], "color": "#5fd06a" },
+        { "kind": "ring", "at": "source", "from": 0.48, "to": 0.64, "side": -449.439, "ahead": 87.763, "radius": [[0, 20], [1, 190]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#5fd06a" },
+        {
+          "kind": "shape",
+          "shape": "crystal",
+          "at": "source",
+          "from": 0,
+          "to": 0.56,
+          "side": "sin(3.77 + t * 2.912) * 470 * min(1, t * 3.5)",
+          "ahead": "cos(3.77 + t * 2.912) * 300 * min(1, t * 3.5)",
+          "turn": "-pi / 2 + 0.25 * sin(t * 9 + 3)",
+          "scale": "62 * min(1, t * 4.667) * (1 + 0.35 * pow(t, 14))",
+          "alpha": [[0, 0], [0.15, 1], [1, 1]],
+          "color": "#ffd23c"
+        },
+        { "kind": "sound", "from": 0.56, "sound": "stone.metal" },
+        { "kind": "particles", "at": "source", "particles": "stone.metal", "from": 0.56, "side": 182.475, "ahead": 276.467 },
+        { "kind": "glow", "at": "source", "from": 0.56, "to": 0.7, "side": 182.475, "ahead": 276.467, "radius": [[0, 60], [0.2, 210], [1, 260]], "alpha": [[0, 1], [1, 0]], "color": "#ffd23c" },
+        { "kind": "ring", "at": "source", "from": 0.56, "to": 0.72, "side": 182.475, "ahead": 276.467, "radius": [[0, 20], [1, 190]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ffd23c" },
+        {
+          "kind": "shape",
+          "shape": "crystal",
+          "at": "source",
+          "from": 0,
+          "to": 0.64,
+          "side": "sin(5.027 + t * 3.328) * 470 * min(1, t * 4.0)",
+          "ahead": "cos(5.027 + t * 3.328) * 300 * min(1, t * 4.0)",
+          "turn": "-pi / 2 + 0.25 * sin(t * 9 + 4)",
+          "scale": "62 * min(1, t * 5.333) * (1 + 0.35 * pow(t, 14))",
+          "alpha": [[0, 0], [0.15, 1], [1, 1]],
+          "color": "#c98a4a"
+        },
+        { "kind": "sound", "from": 0.64, "sound": "stone.earth" },
+        { "kind": "particles", "at": "source", "particles": "stone.earth", "from": 0.64, "side": 412.336, "ahead": -143.977 },
+        { "kind": "glow", "at": "source", "from": 0.64, "to": 0.78, "side": 412.336, "ahead": -143.977, "radius": [[0, 60], [0.2, 210], [1, 260]], "alpha": [[0, 1], [1, 0]], "color": "#c98a4a" },
+        { "kind": "ring", "at": "source", "from": 0.64, "to": 0.8, "side": 412.336, "ahead": -143.977, "radius": [[0, 20], [1, 190]], "width": [[0, 9], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#c98a4a" }
+      ]
+    },
+    "elements": {
+      "seconds": 2.2,
+      "hit": 0.7,
+      "layers": [
+        { "kind": "sound", "sound": "shot.shard" },
+        { "kind": "glow", "at": "source", "from": 0.02, "to": 0.3, "radius": [[0, 10], [0.5, 90], [1, 30]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#ff5a3c" },
+        { "kind": "glow", "at": "source", "from": 0.07, "to": 0.35, "radius": [[0, 10], [0.5, 90], [1, 30]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#46b4ff" },
+        { "kind": "glow", "at": "source", "from": 0.12, "to": 0.4, "radius": [[0, 10], [0.5, 90], [1, 30]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#5fd06a" },
+        { "kind": "glow", "at": "source", "from": 0.17, "to": 0.45, "radius": [[0, 10], [0.5, 90], [1, 30]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#ffd23c" },
+        { "kind": "glow", "at": "source", "from": 0.22, "to": 0.5, "radius": [[0, 10], [0.5, 90], [1, 30]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#c98a4a" },
+        { "kind": "bullets", "shape": "crystal", "pattern": "five.streams", "to": 0.72, "count": 40, "size": 1.25, "colors": ["#ff5a3c", "#46b4ff", "#5fd06a", "#ffd23c", "#c98a4a"] },
+        { "kind": "ring", "at": "target", "from": 0.7, "to": 0.86, "radius": [[0, 14], [1, 230]], "width": [[0, 10], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ff5a3c" },
+        { "kind": "sound", "from": 0.7, "sound": "stone.fire" },
+        { "kind": "ring", "at": "target", "from": 0.745, "to": 0.895, "radius": [[0, 14], [1, 216]], "width": [[0, 10], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#46b4ff" },
+        { "kind": "sound", "from": 0.745, "sound": "stone.water" },
+        { "kind": "ring", "at": "target", "from": 0.79, "to": 0.93, "radius": [[0, 14], [1, 202]], "width": [[0, 10], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#5fd06a" },
+        { "kind": "sound", "from": 0.79, "sound": "stone.wood" },
+        { "kind": "ring", "at": "target", "from": 0.835, "to": 0.965, "radius": [[0, 14], [1, 188]], "width": [[0, 10], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ffd23c" },
+        { "kind": "sound", "from": 0.835, "sound": "stone.metal" },
+        { "kind": "ring", "at": "target", "from": 0.88, "to": 1.0, "radius": [[0, 14], [1, 174]], "width": [[0, 10], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#c98a4a" },
+        { "kind": "sound", "from": 0.88, "sound": "stone.earth" },
+        { "kind": "glow", "at": "target", "from": 0.7, "to": 1, "radius": [[0, 40], [0.3, 260], [1, 300]], "alpha": [[0, 0.9], [1, 0]], "color": "#e8d2ff" },
+        { "kind": "particles", "at": "target", "particles": "stones", "from": 0.7 },
+        { "kind": "shake", "from": 0.7, "to": 0.9, "amount": [[0, 8], [1, 0]] }
+      ]
+    }
+  },
+  "patterns": {
+    "five.streams": { "perRow": 5, "side": "(u * 4.6 * cos(t * 7 + row * 0.25) + sin(t * 7 + u * 2) * 1.6) * min(1, t * 4) * min(1, max(0, (1 - t) / 0.3))", "delay": "row * 0.06" }
+  },
+  "particles": {
+    "stone.fire": { "shape": "splinter", "colors": ["#ff5a3c", "#ffffff"], "count": 18, "size": 13, "sizeSpread": 0.5, "seconds": 0.8, "speed": 330, "speedSpread": 0.5, "spread": 360, "gravity": 620, "spin": 6 },
+    "stone.water": { "shape": "splinter", "colors": ["#46b4ff", "#ffffff"], "count": 18, "size": 13, "sizeSpread": 0.5, "seconds": 0.8, "speed": 330, "speedSpread": 0.5, "spread": 360, "gravity": 620, "spin": 6 },
+    "stone.wood": { "shape": "splinter", "colors": ["#5fd06a", "#ffffff"], "count": 18, "size": 13, "sizeSpread": 0.5, "seconds": 0.8, "speed": 330, "speedSpread": 0.5, "spread": 360, "gravity": 620, "spin": 6 },
+    "stone.metal": { "shape": "splinter", "colors": ["#ffd23c", "#ffffff"], "count": 18, "size": 13, "sizeSpread": 0.5, "seconds": 0.8, "speed": 330, "speedSpread": 0.5, "spread": 360, "gravity": 620, "spin": 6 },
+    "stone.earth": { "shape": "splinter", "colors": ["#c98a4a", "#ffffff"], "count": 18, "size": 13, "sizeSpread": 0.5, "seconds": 0.8, "speed": 330, "speedSpread": 0.5, "spread": 360, "gravity": 620, "spin": 6 },
+    "stones": { "shape": "splinter", "colors": ["#ff5a3c", "#46b4ff", "#5fd06a", "#ffd23c", "#c98a4a"], "count": 40, "size": 12, "sizeSpread": 0.5, "seconds": 0.7, "speed": 460, "speedSpread": 0.6, "spread": 360, "gravity": 500, "spin": 6 }
+  },
+  "shapes": {
+    "crystal": {
+      "parts": [
+        { "points": [[1.25, 0], [0.55, 0.46], [-0.75, 0.46], [-1.2, 0], [-0.75, -0.46], [0.55, -0.46]] },
+        { "points": [[1.25, 0], [0.55, 0.14], [-0.75, 0.14], [-1.2, 0], [-0.75, -0.46], [0.55, -0.46]], "color": "#ffffff66" },
+        { "points": [[0.55, -0.36], [-0.7, -0.36], [-0.7, -0.2], [0.55, -0.2]], "color": "#ffffffcc" },
+        { "points": [[1.25, 0], [0.55, 0.46], [-0.75, 0.46], [-1.2, 0], [-0.75, -0.46], [0.55, -0.46], [1.25, 0]], "width": 0.09, "color": "#ffffff" },
+        { "points": [[1.25, 0], [0.55, 0.14], [-0.75, 0.14], [-1.2, 0]], "width": 0.05, "color": "#ffffff" }
+      ]
+    },
+    "splinter": { "parts": [{"points": [[1, 0.1], [-0.5, 0.55], [-0.9, -0.3]]}, {"points": [[1, 0.1], [-0.5, 0.55], [-0.9, -0.3], [1, 0.1]], "width": 0.12, "color": "#ffffff"}] }
+  },
+  "sounds": {
+    "stone.fire": { "files": ["audio/sfx/stone.ogg"], "volume": 0.9, "pitch": [1.0, 1.0] },
+    "stone.water": { "files": ["audio/sfx/stone.ogg"], "volume": 0.9, "pitch": [1.189, 1.189] },
+    "stone.wood": { "files": ["audio/sfx/stone.ogg"], "volume": 0.9, "pitch": [1.335, 1.335] },
+    "stone.metal": { "files": ["audio/sfx/stone.ogg"], "volume": 0.9, "pitch": [1.498, 1.498] },
+    "stone.earth": { "files": ["audio/sfx/stone.ogg"], "volume": 0.9, "pitch": [1.782, 1.782] },
+    "lights.up": { "files": ["audio/sfx/mist-lifts.ogg"], "volume": 0.5, "pitch": [1.1, 1.12] }
+  }
+}

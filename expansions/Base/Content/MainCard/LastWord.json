@@ -1,0 +1,19 @@
+{
+  "id": "base.last_word",
+  "name": "card.base.last_word.name",
+  "cardTypes": [
+    "Action",
+    "Danmaku"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.last_word.description",
+  "copiesBySeason": {
+    "Summer": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.attackallplayers"
+    }
+  ]
+}

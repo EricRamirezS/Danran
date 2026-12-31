@@ -1,0 +1,22 @@
+{
+  "id": "base.grimoire",
+  "name": "card.base.grimoire.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.grimoire.description",
+  "copiesBySeason": {
+    "Summer": 1,
+    "Autumn": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.drawcards",
+      "parameters": {
+        "count": "2"
+      }
+    }
+  ]
+}

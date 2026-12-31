@@ -1,0 +1,68 @@
+{
+  "id": "base.miko",
+  "name": "character.base.miko.name",
+  "shortName": "character.base.miko.short_name",
+  "description": "character.base.miko.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.miko.give",
+      "abilityType": "Activated",
+      "displayText": "ability.base.miko.give",
+      "playRequirements": [
+        { "requirementType": "MainStepPlay" },
+        { "requirementType": "TargetHasCards", "parameters": { "player": "controller" } }
+      ],
+      "effects": [
+        { "effectType": "core.givecardstoplayer" }
+      ]
+    },
+    {
+      "abilityId": "base.miko.empty_hand",
+      "abilityType": "Triggered",
+      "displayText": "ability.base.miko.empty_hand",
+      "isOptional": true,
+      "triggerState": {
+        "requirementType": "Composite",
+        "parameters": { "operator": "NOT" },
+        "subRequirements": [
+          { "requirementType": "TargetHasCards" }
+        ]
+      },
+      "playRequirements": [
+        { "requirementType": "SpellCardLimit" }
+      ],
+      "ignoresTimingOf": [ "SpellCard" ],
+      "effects": [
+        { "effectType": "core.activatespellcard" }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.miko.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.miko.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.discardandredraw",
+            "params": {
+              "target": "any",
+              "discard": "Hand",
+              "draw": "3",
+              "prompts": { "target": "spell.base.miko.prompt.player" }
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          { "effectType": "core.attack" }
+        ]
+      }
+    ]
+  }
+}

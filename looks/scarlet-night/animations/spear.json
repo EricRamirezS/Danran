@@ -1,0 +1,20 @@
+{
+  "animations": {
+    // The game has an animation of this name; the package of the higher priority is seen.
+    "gungnir": {
+      "seconds": 1.7,
+      "hit": 0.82,
+      "layers": [
+        { "kind": "glow", "at": "source", "from": 0, "to": 0.55, "radius": [[0, 30], [1, 320]], "alpha": [[0, 0], [0.7, 0.9], [1, 0]], "color": "#ff2844" },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.4, "radius": [[0, 260], [1, 30]], "width": [[0, 1], [1, 7]], "alpha": [[0, 0], [0.4, 0.9], [1, 0.4]], "color": "#ffb0a0" },
+        { "kind": "bullets", "from": 0, "to": 1, "size": 0.9 },
+        { "kind": "trail", "from": 0.45, "to": 0.86, "along": "t*t*t", "width": 40, "length": 0.65, "alpha": [[0, 0.9], [1, 0.7]], "colors": ["#ff2844", "#ffffff"] },
+        { "kind": "shape", "shape": "spear", "at": "between", "from": 0, "to": 0.86, "along": [[0, 0], [0.5, -0.04], [1, 1]], "scale": [[0, 30], [0.4, 200], [1, 230]], "alpha": [[0, 0], [0.25, 1], [1, 1]], "color": "#ff2844" },
+        { "kind": "particles", "particles": "bats.burst", "at": "target", "from": 0.82, "to": 1 },
+        { "kind": "flash", "from": 0.82, "to": 1, "alpha": [[0, 0.6], [1, 0]], "color": "#ff2844" },
+        { "kind": "shake", "from": 0.82, "to": 1, "amount": [[0, 20], [1, 0]] }
+      ]
+    },
+    "bats.leave": { "seconds": 1, "layers": [{ "kind": "particles", "particles": "bats.burst", "at": "target", "from": 0, "to": 1 }] }
+  }
+}

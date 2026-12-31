@@ -1,0 +1,44 @@
+{
+  "id": "base.sorcerers_sutra_scroll",
+  "name": "card.base.sorcerers_sutra_scroll.name",
+  "cardTypes": [
+    "Item",
+    "Artifact"
+  ],
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "pointValue": 5,
+  "deckId": "MainDeck",
+  "description": "card.base.sorcerers_sutra_scroll.description",
+  "copiesBySeason": {
+    "Autumn": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "MaxHandSize": 3,
+        "DrawStepExtraCards": 1
+      }
+    },
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.sorcerers_sutra_scroll.draw_on_play",
+        "displayText": "card.base.sorcerers_sutra_scroll.draw_on_play",
+        "trigger": "OnEquip",
+        "effects": [
+          {
+            "effectType": "core.drawcards",
+            "params": {
+              "count": "1"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "events": [{"on": "attack.begins", "when": {"owner": "base.remilia", "source": "spellcard"}, "play": {"animation": "gungnir"}}],
+  "animations": {
+    "gungnir": {
+      "seconds": 2.2,
+      "hit": 0.78,
+      "layers": [
+        { "kind": "drain", "to": 0.9, "amount": [[0, 0], [0.3, 0.45], [0.8, 0.45], [1, 0]], "color": "#ffd2d6" },
+        { "kind": "sound", "sound": "spear.forms" },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.2, "radius": [[0, 330], [1, 24]], "width": [[0, 1], [1, 7]], "alpha": [[0, 0], [0.5, 0.8], [1, 0.2]], "color": "#ff3d55" },
+        { "kind": "ring", "at": "source", "from": 0.1, "to": 0.3, "radius": [[0, 330], [1, 24]], "width": [[0, 1], [1, 7]], "alpha": [[0, 0], [0.5, 0.8], [1, 0.2]], "color": "#ff8a92" },
+        { "kind": "glow", "at": "source", "from": 0, "to": 0.6, "radius": [[0, 20], [0.5, 170], [1, 150]], "alpha": [[0, 0], [0.4, 0.55], [0.75, 0.45], [1, 0]], "color": "#d80f30" },
+        { "kind": "particles", "at": "source", "particles": "spear.embers", "from": 0.3 },
+        { "kind": "beam", "from": 0.64, "to": 0.9, "along": [[0, 0.05], [0.25, 0.06], [0.53, 0.2], [0.81, 0.85], [1, 1.5]], "length": [[0, 0.02], [0.25, 0.24], [0.53, 0.62], [0.81, 0.6], [1, 0.4]], "width": [[0, 20], [0.4, 58], [1, 20]], "alpha": [[0, 0], [0.25, 0.75], [0.6, 0.7], [1, 0]], "colors": ["#c00a28", "#ff5a6c"] },
+        {
+          "kind": "picture",
+          "file": "effects/gungnir.png",
+          "at": "between",
+          "from": 0.04,
+          "to": 0.94,
+          "along": [[0, 0.12], [0.28, 0.28], [0.48, 0.28], [0.6, 0.14], [0.66, 0.14], [0.74, 0.32], [0.82, 0.85], [0.9, 1.5], [1, 2.3]],
+          "stretch": [[0, 0.02], [0.2, 1.05], [0.26, 1], [0.66, 1], [0.76, 1.14], [1, 1.14]],
+          "scale": [[0, 190], [0.24, 285], [0.48, 285], [0.6, 300], [1, 300]],
+          "alpha": [[0, 0], [0.14, 1], [0.88, 1], [1, 0]]
+        },
+        { "kind": "sound", "from": 0.66, "sound": "spear.flies" },
+        { "kind": "ring", "at": "target", "from": 0.78, "to": 0.96, "radius": [[0, 20], [1, 310]], "width": [[0, 16], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ff3d55" },
+        { "kind": "ring", "at": "target", "from": 0.81, "to": 1, "radius": [[0, 20], [1, 220]], "width": [[0, 8], [1, 1]], "alpha": [[0, 0.9], [1, 0]], "color": "#ffd0d0" },
+        { "kind": "particles", "at": "target", "particles": "spear.embers", "from": 0.78 },
+        { "kind": "particles", "at": "target", "particles": "spear.bats", "from": 0.78 },
+        { "kind": "flash", "from": 0.78, "to": 0.92, "alpha": [[0, 0.3], [1, 0]], "color": "#e0183a" },
+        { "kind": "shake", "from": 0.78, "to": 0.96, "amount": [[0, 17], [1, 0]] }
+      ]
+    }
+  },
+  "particles": {
+    "spear.embers": { "shape": "dot", "colors": ["#ff3d55", "#ffb0b0", "#c00a28"], "count": 28, "size": 5, "sizeSpread": 0.6, "seconds": 0.8, "speed": 480, "speedSpread": 0.7, "spread": 360 },
+    "spear.bats": { "shape": "small.bat", "colors": ["#8c0820", "#5a0016", "#c01030"], "count": 11, "size": 30, "sizeSpread": 0.35, "seconds": 1.5, "speed": 520, "speedSpread": 0.6, "spread": 360, "sway": 24, "gravity": -160 }
+  },
+  "shapes": {
+    "small.bat": {
+      "parts": [
+        { "points": [[0, -0.14], [0.08, -0.34], [0.13, -0.18], [0.34, -0.3], [0.62, -0.48], [1, -0.32], [0.9, -0.06], [0.84, 0.16], [0.7, 0], [0.56, 0.18], [0.4, 0.06], [0.24, 0.2], [0.12, 0.14], [0, 0.42], [-0.12, 0.14], [-0.24, 0.2], [-0.4, 0.06], [-0.56, 0.18], [-0.7, 0], [-0.84, 0.16], [-0.9, -0.06], [-1, -0.32], [-0.62, -0.48], [-0.34, -0.3], [-0.13, -0.18], [-0.08, -0.34]] }
+      ]
+    }
+  },
+  "sounds": {
+    "spear.forms": { "files": ["audio/sfx/spear-forms.ogg"], "pitch": [0.98, 1.02] },
+    "spear.flies": { "files": ["audio/sfx/spear-flies.ogg"], "volume": 0.9, "pitch": [0.98, 1.02] }
+  }
+}

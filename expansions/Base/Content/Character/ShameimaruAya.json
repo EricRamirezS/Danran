@@ -1,0 +1,87 @@
+{
+  "id": "base.aya",
+  "name": "character.base.aya.name",
+  "shortName": "character.base.aya.short_name",
+  "description": "character.base.aya.ability",
+  "season": "Autumn",
+  "abilities": [
+    {
+      "abilityId": "base.aya.cancel_danmaku",
+      "displayText": "ability.base.aya.cancel_danmaku",
+      "abilityType": "Triggered",
+      "triggerEvent": "CardPlayed",
+      "isOptional": true,
+      "usageLimit": 1,
+      "usageReset": "EveryTurn",
+      "triggerRequirement": {
+        "requirementType": "Composite",
+        "parameters": {
+          "operator": "AND"
+        },
+        "subRequirements": [
+          {
+            "requirementType": "EventParticipantIsOther",
+            "parameters": {
+              "role": "actor"
+            }
+          },
+          {
+            "requirementType": "TargetStackItemIs",
+            "parameters": {
+              "types": [ "Danmaku" ]
+            }
+          }
+        ]
+      },
+      "playRequirements": [
+        {
+          "requirementType": "CanCancelCardType",
+          "parameters": {
+            "canCancelCardTypes": [ "Danmaku" ]
+          }
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.discardcardoftypecost",
+          "params": {
+            "type": "Danmaku"
+          }
+        },
+        {
+          "effectType": "core.cancelcard",
+          "params": {
+            "targetType": [ "Danmaku" ]
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.aya.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.aya.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.revealandfiltertohand",
+            "params": {
+              "count": "5",
+              "filterType": "Danmaku"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "themes": [
+    {"when": {"character": "base.alice"}, "file": "audio/themes/alice.ogg", "from": 0.5, "length": 128.3329, "title": "Doll Judgment", "origin": "ZUN, Perfect Cherry Blossom", "comment": "music.about.alice"},
+    {"when": {"character": "base.aya"}, "file": "audio/themes/aya.ogg", "from": 0.5, "length": 123.1935, "title": "The Youkai Mountain ~ Mysterious Mountain", "origin": "ZUN, Mountain of Faith", "comment": "music.about.aya"},
+    {"when": {"character": "base.byakuren"}, "file": "audio/themes/byakuren.ogg", "from": 0.5, "length": 130.3397, "title": "Emotional Skyscraper ~ Cosmic Mind", "origin": "ZUN, Undefined Fantastic Object", "comment": "music.about.byakuren"},
+    {"when": {"character": "base.cirno"}, "file": "audio/themes/cirno.ogg", "from": 0.5, "length": 130.4852, "title": "Beloved Tomboyish Girl", "origin": "ZUN, Embodiment of Scarlet Devil", "comment": "music.about.cirno"},
+    {"when": {"character": "base.eirin"}, "file": "audio/themes/eirin.ogg", "from": 0.5, "length": 132.5138, "title": "Gensokyou Millennium ~ History of the Moon", "origin": "ZUN, Imperishable Night", "comment": "music.about.eirin"},
+    {"when": {"character": "base.futo"}, "file": "audio/themes/futo.ogg", "from": 0.5, "length": 122.2027, "title": "Legend of the Great Miwa", "origin": "ZUN, Ten Desires", "comment": "music.about.futo"},
+    {"when": {"character": "base.keine"}, "file": "audio/themes/keine.ogg", "from": 0.5, "length": 128.0448, "title": "Plain Asia", "origin": "ZUN, Imperishable Night", "comment": "music.about.keine"},
+    {"when": {"character": "base.marisa"}, "file": "audio/themes/marisa.ogg", "from": 0.5, "length": 134.1248, "title": "Love-Colored Master Spark", "origin": "ZUN, Imperishable Night", "comment": "music.about.marisa"},
+    {"when": {"character": "base.meiling"}, "file": "audio/themes/meiling.ogg", "from": 0.5, "length": 111.8907, "title": "Shanghai Alice of Meiji 17", "origin": "ZUN, Embodiment of Scarlet Devil", "comment": "music.about.meiling"},
+    {"when": {"character": "base.miko"}, "file": "audio/themes/miko.ogg", "from": 0.5, "length": 116.6897, "title": "Shoutoku Legend ~ True Administrator", "origin": "ZUN, Ten Desires", "comment": "music.about.miko"},
+    {"when": {"character": "base.nitori"}, "file": "audio/themes/nitori.ogg", "from": 0.5, "length": 118.2392, "title": "Akutagawa Ryuunosuke's Kappa ~ Candid Friend", "origin": "ZUN, Mountain of Faith", "comment": "music.about.nitori"},
+    {"when": {"character": "base.patchouli"}, "file": "audio/themes/patchouli.ogg", "from": 0.5, "length": 128.7418, "title": "Locked Girl ~ The Girl's Secret Room", "origin": "ZUN, Embodiment of Scarlet Devil", "comment": "music.about.patchouli"},
+    {"when": {"character": "base.reimu"}, "file": "audio/themes/reimu.ogg", "from": 0.5, "length": 132.195, "title": "Maiden's Capriccio ~ Dream Battle", "origin": "ZUN, Imperishable Night", "comment": "music.about.reimu"},
+    {"when": {"character": "base.reisen"}, "file": "audio/themes/reisen.ogg", "from": 0.5, "length": 126.7352, "title": "Lunatic Eyes ~ Invisible Full Moon", "origin": "ZUN, Imperishable Night", "comment": "music.about.reisen"},
+    {"when": {"character": "base.remilia"}, "file": "audio/themes/remilia.ogg", "from": 0.5, "length": 128.2377, "title": "Septette for the Dead Princess", "origin": "ZUN, Embodiment of Scarlet Devil", "comment": "music.about.remilia"},
+    {"when": {"character": "base.sakuya"}, "file": "audio/themes/sakuya.ogg", "from": 0.5, "length": 134.0679, "title": "Flowering Night", "origin": "ZUN, Phantasmagoria of Flower View", "comment": "music.about.sakuya"},
+    {"when": {"character": "base.sanae"}, "file": "audio/themes/sanae.ogg", "from": 0.5, "length": 128.7015, "title": "Faith Is for the Transient People", "origin": "ZUN, Mountain of Faith", "comment": "music.about.sanae"},
+    {"when": {"character": "base.satori"}, "file": "audio/themes/satori.ogg", "from": 0.5, "length": 130.1958, "title": "Satori Maiden ~ 3rd eye", "origin": "ZUN, Subterranean Animism", "comment": "music.about.satori"},
+    {"when": {"character": "base.suika"}, "file": "audio/themes/suika.ogg", "from": 0.5, "length": 117.8002, "title": "Broken Moon", "origin": "ZUN, Immaterial and Missing Power", "comment": "music.about.suika"},
+    {"when": {"character": "base.tenshi"}, "file": "audio/themes/tenshi.ogg", "from": 0.5, "length": 119.7021, "title": "Wonderful Heaven", "origin": "ZUN, Scarlet Weather Rhapsody", "comment": "music.about.tenshi"},
+    {"when": {"character": "base.utsuho"}, "file": "audio/themes/utsuho.ogg", "from": 0.5, "length": 121.4933, "title": "Solar Sect of Mystic Wisdom ~ Nuclear Fusion", "origin": "ZUN, Subterranean Animism", "comment": "music.about.utsuho"},
+    {"when": {"character": "base.youmu"}, "file": "audio/themes/youmu.ogg", "from": 0.5, "length": 133.676, "title": "Hiroari Shoots a Strange Bird ~ Till When?", "origin": "ZUN, Perfect Cherry Blossom", "comment": "music.about.youmu"},
+    {"when": {"character": "base.yukari"}, "file": "audio/themes/yukari.ogg", "from": 0.5, "length": 126.3122, "title": "Necrofantasia", "origin": "ZUN, Perfect Cherry Blossom", "comment": "music.about.yukari"},
+    {"when": {"character": "base.yuuka"}, "file": "audio/themes/yuuka.ogg", "from": 0.5, "length": 123.0022, "title": "Gensokyou, Past and Present ~ Flower Land", "origin": "ZUN, Phantasmagoria of Flower View", "comment": "music.about.yuuka"}
+  ]
+}

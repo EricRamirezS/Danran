@@ -1,0 +1,11 @@
+{
+  "InvocationRequirements": [
+    { "requirementType": "SpellCardTiming" },
+    { "requirementType": "SpellCardLimit" }
+  ],
+  "MainStepPlay": [
+    { "requirementType": "IsCurrentPlayer" },
+    { "requirementType": "ActivePhaseIs", "parameters": { "phase": "base.main" } },
+    { "requirementType": "StackIsEmpty" }
+  ]
+}

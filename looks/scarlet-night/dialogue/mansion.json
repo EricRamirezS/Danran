@@ -1,0 +1,9 @@
+{
+  "dialogue": [
+    // Each text is a key of localization/*.json. Words can also be written here directly.
+    { "when": { "character": "base.remilia" }, "lines": { "turn": ["night.remilia.turn"], "attack": ["night.remilia.attack.1", "night.remilia.attack.2"], "hit": ["night.remilia.hit"], "dodge": ["night.remilia.dodge"], "win": ["night.remilia.win"] } },
+    { "when": { "character": "base.sakuya" }, "lines": { "turn": ["night.sakuya.turn"], "attack": ["night.sakuya.attack"], "dodge": ["night.sakuya.dodge"] } },
+    { "when": { "character": "base.patchouli" }, "lines": { "turn": ["night.patchouli.turn"], "hit": ["night.patchouli.hit"] } },
+    { "when": { "character": "base.meiling" }, "lines": { "turn": ["night.meiling.turn"], "out": ["night.meiling.out"] } }
+  ]
+}

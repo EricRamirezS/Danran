@@ -1,0 +1,6 @@
+{
+  "theme": {
+    // Every colour that is not here stays as the game has it.
+    "colors": { "moss": "#6b1f33", "persimmon": "#b3202f", "rust": "#8e1a2a", "arrow": "#ff3d55", "arrowlock": "#ff5a4a", "number": "#b3202f", "night": "#200c16", "lamp": "#ffb7a0", "spine.0": "#6b1f33", "life": "#ff5a5f" }
+  }
+}

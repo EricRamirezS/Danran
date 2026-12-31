@@ -1,0 +1,59 @@
+{
+  "id": "base.sanae",
+  "name": "character.base.sanae.name",
+  "shortName": "character.base.sanae.short_name",
+  "description": "character.base.sanae.ability",
+  "season": "Autumn",
+  "abilities": [
+    {
+      "abilityId": "base.sanae.look",
+      "displayText": "ability.base.sanae.look",
+      "abilityType": "Triggered",
+      "triggerEvent": "CardPlayed",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "Composite",
+        "parameters": { "operator": "AND" },
+        "subRequirements": [
+          { "requirementType": "EventParticipantIsSelf", "parameters": { "role": "actor" } },
+          { "requirementType": "EventCardIsType", "parameters": { "filter": { "cardType": "Danmaku" } } }
+        ]
+      },
+      "effects": [
+        { "effectType": "core.routetopcards" }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.sanae.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.sanae.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.revealhand",
+            "params": {
+              "target": "another",
+              "requiresRange": "true",
+              "prompts": { "target": "spell.base.sanae.prompt.target" }
+            }
+          },
+          {
+            "effectType": "core.multiattack",
+            "params": {
+              "target": "shared",
+              "count": {
+                "source": "cardsMatching",
+                "filter": { "cardType": "Danmaku" },
+                "player": "target",
+                "min": 1
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "chapters": { "chains": { "order": 60 } },
+  "lessons": {
+    "chain": {
+      "chapter": "chains", "order": 10,
+      "table": {
+        "expansions": ["Base"], "seed": 61, "turn": "P4", "step": "base.main",
+        "seats": [
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.bomb:Winter", "base.graze:Spring"] },
+          { "character": "base.sanae", "role": "base.ex_boss", "hand": ["base.power:Winter", "base.shoot:Summer"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.power:Summer", "base.grimoire:Autumn"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.shoot:Winter", "base.power:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "attack", "by": "P4", "do": ["base.shoot", "P1"] },
+        { "say": "waiting", "point": ["chain"] },
+        { "say": "bomb", "do": ["base.bomb"] },
+        { "say": "canceled", "point": ["P4"], "when": ["settled"] }
+      ]
+    },
+    "counter": {
+      "chapter": "chains", "order": 20,
+      "table": {
+        "expansions": ["Base"], "seed": 62, "turn": "P4", "step": "base.main",
+        "decks": { "MainDeck": ["base.grimoire:Summer"] },
+        "seats": [
+          { "character": "base.sakuya", "role": "base.stage_boss", "hand": ["base.spiritual_attack:Summer", "base.power:Winter"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.power:Summer", "base.shoot:Winter"] },
+          { "character": "base.meiling", "role": "base.ex_boss", "hand": ["base.power:Spring", "base.grimoire:Autumn"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.shoot:Spring", "base.power:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "attack", "by": "P4", "do": ["base.shoot", "P1"] },
+        { "say": "spell", "do": ["base.spiritual_attack"] },
+        { "say": "hit", "point": ["P4"], "when": ["settled"] }
+      ]
+    },
+    "deep": {
+      "chapter": "chains", "order": 30,
+      "table": {
+        "expansions": ["Base"], "seed": 63, "step": "base.main",
+        "seats": [
+          { "character": "base.marisa", "role": "base.stage_boss", "life": 1, "hand": ["base.1up:Winter", "base.bomb:Summer", "base.shoot:Summer"] },
+          { "character": "base.keine", "role": "base.ex_boss", "hand": ["base.spiritual_attack:Spring", "base.shoot:Winter"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.graze:Spring", "base.power:Autumn"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.power:Spring", "base.grimoire:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "life", "do": ["base.1up", "P1"] },
+        { "say": "keine", "by": "P2", "do": ["base.spiritual_attack"] },
+        { "say": "two", "point": ["chain"] },
+        { "say": "bomb", "do": ["base.bomb"] },
+        { "say": "top", "point": ["chain"] },
+        { "say": "saved", "point": ["life"], "when": ["settled"] }
+      ]
+    },
+    "duel": {
+      "chapter": "chains", "order": 40,
+      "table": {
+        "expansions": ["Base"], "seed": 66, "step": "base.main",
+        "seats": [
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.shoot:Summer", "base.bomb:Autumn"] },
+          { "character": "base.sakuya", "role": "base.heroine", "shown": true, "hand": ["base.spiritual_attack:Summer", "base.graze:Spring"] },
+          { "character": "base.meiling", "role": "base.ex_boss", "hand": ["base.power:Spring", "base.grimoire:Autumn"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.power:Summer", "base.shoot:Winter"] }
+        ]
+      },
+      "steps": [
+        { "say": "shoot", "do": ["base.shoot", "P2"] },
+        { "say": "world", "by": "P2", "do": ["base.spiritual_attack"] },
+        { "say": "bomb", "do": ["base.bomb"] },
+        { "say": "graze", "point": ["chain"], "by": "P2", "do": ["base.graze"] },
+        { "say": "end", "when": ["settled"] }
+      ]
+    },
+    "anytime": {
+      "chapter": "chains", "order": 50,
+      "table": {
+        "expansions": ["Base"], "seed": 64, "turn": "P2", "step": "base.main",
+        "seats": [
+          { "character": "base.meiling", "role": "base.ex_boss", "life": 1, "hand": ["base.shoot:Summer", "base.power:Winter"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.shoot:Spring", "base.power:Autumn"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "defeated": true },
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.shoot:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "danger", "by": "P2", "do": ["base.shoot", "P1"] },
+        { "say": "priority", "point": ["chain"] },
+        { "say": "reveal", "do": ["revealrole"] },
+        { "say": "form", "point": ["role", "life"], "when": ["settled"] }
+      ]
+    },
+    "zero": {
+      "chapter": "chains", "order": 60,
+      "table": {
+        "expansions": ["Base"], "seed": 65, "turn": "P4", "step": "base.main",
+        "decks": { "MainDeck": ["base.graze:Summer"] },
+        "seats": [
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "life": 1, "hand": ["base.1up:Autumn", "base.shoot:Spring"] },
+          { "character": "base.sanae", "role": "base.ex_boss", "hand": ["base.power:Winter", "base.shoot:Summer"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.power:Summer", "base.grimoire:Autumn"] },
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.laser_shot", "base.power:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "laser", "by": "P4", "do": ["base.laser_shot", "P1"] },
+        { "say": "zero", "point": ["life"] },
+        { "say": "save", "do": ["base.1up"] },
+        { "say": "back", "point": ["life"], "when": ["settled"] }
+      ]
+    },
+    "save": {
+      "chapter": "chains", "order": 70,
+      "table": {
+        "expansions": ["Base"], "seed": 66, "turn": "P4", "step": "base.main",
+        "decks": { "MainDeck": ["base.power:Spring"] },
+        "seats": [
+          { "character": "base.sakuya", "role": "base.partner", "hand": ["base.1up:Winter", "base.shoot:Winter"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "life": 1, "hand": ["base.shoot:Spring", "base.power:Winter"] },
+          { "character": "base.remilia", "role": "base.ex_boss", "hand": ["base.power:Autumn", "base.shoot:Autumn"] },
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.laser_shot", "base.power:Summer"] }
+        ]
+      },
+      "steps": [
+        { "say": "need", "point": ["role", "P2"] },
+        { "say": "laser", "point": ["P4"], "by": "P4", "do": ["base.laser_shot", "P2"] },
+        { "say": "zero", "point": ["P2"] },
+        { "say": "save", "do": ["base.1up"] },
+        { "say": "back", "point": ["P2"], "when": ["settled"] },
+        { "say": "whom", "point": ["P3"] },
+        { "say": "turn", "card": "base.1up:Winter", "point": ["part:text"] }
+      ]
+    }
+  }
+}

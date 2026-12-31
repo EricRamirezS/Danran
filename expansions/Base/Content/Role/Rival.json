@@ -1,0 +1,68 @@
+{
+  "id": "base.rival",
+  "roleType": "Rival",
+  "roleName": "role.base.rival.name",
+  "description": "role.base.rival.description",
+  "copies": 1,
+  "players": 8,
+  "season": "Summer",
+  "team": "rival",
+  "condition": {
+    "defeatedRequirements": [
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      },
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "ExtraBoss",
+        "quantity": "All"
+      }
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.rival.take_over",
+        "displayText": "role.base.rival.take_over",
+        "trigger": "PlayerDefeated",
+        "beforeVictoryCheck": true,
+        "triggerRequirement": {
+          "requirementType": "Composite",
+          "parameters": {
+            "operator": "AND"
+          },
+          "subRequirements": [
+            {
+              "requirementType": "EventParticipantIsOther"
+            },
+            {
+              "requirementType": "EventParticipantHasRoleType",
+              "parameters": {
+                "roleType": "Heroine"
+              }
+            }
+          ]
+        },
+        "effects": [
+          {
+            "effectType": "core.revealrole"
+          },
+          {
+            "effectType": "core.takerole"
+          },
+          {
+            "effectType": "core.gainlife",
+            "params": {
+              "target": "self"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "base.nitori",
+  "name": "character.base.nitori.name",
+  "shortName": "character.base.nitori.short_name",
+  "description": "character.base.nitori.ability",
+  "season": "Autumn",
+  "abilities": [
+    {
+      "abilityId": "base.nitori.distance",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": {
+            "Distance": 1
+          }
+        }
+      ]
+    },
+    {
+      "abilityId": "base.nitori.discard_item",
+      "displayText": "ability.base.nitori.discard_item",
+      "abilityType": "Activated",
+      "playRequirements": [
+        {
+          "requirementType": "MainStepPlay"
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.discardequippeditemcost"
+        },
+        {
+          "effectType": "core.drawcards",
+          "params": {
+            "count": "1"
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.nitori.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.nitori.description",
+    "groups": [
+      {
+        "displayText": "spell.base.nitori.group.flood",
+        "effects": [
+          {
+            "effectType": "core.nullifyitems",
+            "params": {
+              "target": "another",
+              "duration": "UntilControllerTurn"
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.nitori.group.attack",
+        "effects": [
+          {
+            "effectType": "core.attack",
+            "params": {
+              "target": "shared"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

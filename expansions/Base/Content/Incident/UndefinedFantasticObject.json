@@ -1,0 +1,21 @@
+{
+  "id": "base.undefined_fantastic_object",
+  "name": "card.base.undefined_fantastic_object.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.undefined_fantastic_object.description",
+  "copiesBySeason": { "Winter": 1 },
+  "onIncidentStepEffects": [
+    {
+      "effectType": "core.reveal",
+      "params": {
+        "count": "3",
+        "keepMax": "1",
+        "keepTypes": "Powerup,Invocation,Healing",
+        "rest": "collect"
+      }
+    }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectedcount", "params": { "count": 12 } }
+  ]
+}

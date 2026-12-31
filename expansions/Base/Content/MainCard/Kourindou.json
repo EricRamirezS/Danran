@@ -1,0 +1,23 @@
+{
+  "id": "base.kourindou",
+  "name": "card.base.kourindou.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.kourindou.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.discardandredraw",
+      "parameters": {
+        "targets": "Self",
+        "discard": "Any",
+        "drawBonus": "1"
+      }
+    }
+  ]
+}

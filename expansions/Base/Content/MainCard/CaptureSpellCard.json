@@ -1,0 +1,21 @@
+{
+  "id": "base.capture_spell_card",
+  "name": "card.base.capture_spell_card.name",
+  "cardTypes": [
+    "Invocation"
+  ],
+  "pointValue": 4,
+  "deckId": "MainDeck",
+  "description": "card.base.capture_spell_card.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.activatespellcard",
+      "parameters": {
+        "chooseOwner": "true"
+      }
+    }
+  ]
+}

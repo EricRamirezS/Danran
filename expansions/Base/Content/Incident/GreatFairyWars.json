@@ -1,0 +1,34 @@
+{
+  "id": "base.great_fairy_wars",
+  "name": "card.base.great_fairy_wars.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.great_fairy_wars.description",
+  "copiesBySeason": { "Summer": 1 },
+  "onManifestEffects": [
+    {
+      "effectType": "core.conditional",
+      "params": {
+        "target": "all other",
+        "condition": "core.discard_card_of_type",
+        "type": "Danmaku",
+        "then": [],
+        "else": [ { "effectType": "core.selfdamage", "params": { "amount": "1" } } ]
+      }
+    }
+  ],
+  "onIncidentStepEffects": [
+    {
+      "effectType": "core.conditional",
+      "params": {
+        "target": "self",
+        "condition": "core.discard_card_of_type",
+        "type": "Danmaku",
+        "then": [],
+        "else": [ { "effectType": "core.selfdamage", "params": { "amount": "1" } } ]
+      }
+    }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectcardtype", "params": { "cardType": "Danmaku", "count": 9 } }
+  ]
+}

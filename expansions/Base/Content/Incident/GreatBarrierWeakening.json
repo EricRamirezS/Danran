@@ -1,0 +1,28 @@
+{
+  "id": "base.great_barrier_weakening",
+  "name": "card.base.great_barrier_weakening.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.great_barrier_weakening.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "DrawSourceOverride",
+      "params": {
+        "deck": "discard",
+        "count": "1",
+        "fallback": "deck"
+      }
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectcardtype",
+      "params": {
+        "cardType": "Invocation",
+        "count": 3
+      }
+    }
+  ]
+}

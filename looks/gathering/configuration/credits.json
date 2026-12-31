@@ -1,0 +1,20 @@
+{
+  "credits": [
+    {"part": "credits.touhou", "who": "ZUN (Team Shanghai Alice)", "what": "credits.touhou.what"},
+    {"part": "credits.card", "who": "Mystery Parfait", "what": "credits.card.what", "link": "https://danmaku.party"},
+    {"part": "credits.game", "who": "Eric Ramírez", "what": "credits.game.what"},
+    {"part": "credits.game", "who": "Google Gemini", "what": "credits.places"},
+    {"part": "credits.recordings", "who": "Mattias Westlund", "what": "credits.strings", "licence": "CC Sampling Plus 1.0", "link": "https://github.com/peastman/sso"},
+    {"part": "credits.recordings", "who": "Alexander Holm", "what": "credits.piano", "licence": "CC BY 3.0", "link": "https://github.com/sfzinstruments/SalamanderGrandPiano"},
+    {"part": "credits.recordings", "who": "Miotello et al., 2026", "what": "credits.room", "licence": "CC BY 4.0", "link": "https://doi.org/10.5281/zenodo.20098848"},
+    {"part": "credits.recordings", "who": "Versilian Studios", "what": "credits.more", "licence": "CC0 1.0", "link": "https://github.com/sgossner/VCSL"},
+    {"part": "credits.recordings", "who": "FreePats", "what": "credits.freepats", "licence": "CC0 1.0", "link": "https://freepats.zenvoid.org"},
+    {"part": "credits.recordings", "who": "sfzinstruments", "what": "credits.sfz", "licence": "CC0 1.0", "link": "https://github.com/sfzinstruments"},
+    {"part": "credits.sounds", "who": "Margaritana", "what": "credits.sounds.what"},
+    {"part": "credits.software", "who": "Juan Linietsky, Ariel Manzur and contributors", "what": "Godot Engine", "licence": "MIT", "link": "https://godotengine.org"},
+    {"part": "credits.software", "who": ".NET Foundation and Contributors", "what": "credits.net", "licence": "MIT", "link": "https://dotnet.microsoft.com"},
+    {"part": "credits.software", "who": "Ruslan Pyrch", "what": "LiteNetLib", "licence": "MIT", "link": "https://github.com/RevenantX/LiteNetLib"},
+    {"part": "credits.software", "who": "Yusuke Nakada", "what": "Lua-CSharp", "licence": "MIT", "link": "https://github.com/nuskey8/Lua-CSharp"},
+    {"part": "credits.software", "who": "Microsoft Corporation", "what": "credits.onnx", "licence": "MIT", "link": "https://github.com/microsoft/onnxruntime"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "base.five_impossible_request",
+  "name": "card.base.five_impossible_request.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.five_impossible_request.description",
+  "copiesBySeason": { "Autumn": 1 },
+  "onIncidentStepEffects": [
+    { "effectType": "core.discardandredraw", "parameters": { "targets": "Self", "discard": "Hand", "draw": "Same" } }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectcardtype", "params": { "cardType": "Artifact", "count": 1 } }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "base.start",
+    "isSkippable": false,
+    "canAutoAdvance": true,
+    "next": "base.incident",
+    "onEnterEffects": [
+      {
+        "effectType": "core.announcestep",
+        "params": {
+          "announces": "TurnStarting",
+          "effects": [
+            { "effectType": "core.resetplayercounters" }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "base.incident",
+    "isSkippable": true,
+    "canAutoAdvance": true,
+    "next": "base.draw",
+    "onEnterEffects": [
+      { "effectType": "core.incidentstep" }
+    ]
+  },
+  {
+    "id": "base.draw",
+    "isSkippable": true,
+    "canAutoAdvance": true,
+    "next": "base.main",
+    "onEnterEffects": [
+      {
+        "effectType": "core.announcestep",
+        "params": {
+          "announces": "DrawStepStarting",
+          "effects": [
+            { "effectType": "core.drawstepcards", "params": { "count": "2" } }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "base.main",
+    "isSkippable": true,
+    "canAutoAdvance": false,
+    "next": "base.discard"
+  },
+  {
+    "id": "base.discard",
+    "isSkippable": true,
+    "canAutoAdvance": true,
+    "next": null,
+    "onEnterEffects": [
+      { "effectType": "core.discardtohandsize" }
+    ]
+  }
+]

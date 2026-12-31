@@ -1,0 +1,86 @@
+{
+  "id": "base.reimu",
+  "name": "character.base.reimu.name",
+  "shortName": "character.base.reimu.short_name",
+  "description": "character.base.reimu.ability",
+  "season": "Spring",
+  "abilities": [
+    {
+      "abilityId": "base.reimu.dodge_costs_more",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.playcost",
+          "params": {
+            "cardType": "Dodge",
+            "answering": "holder",
+            "costs": [
+              {
+                "effectType": "core.discardcards",
+                "params": {
+                  "count": "1",
+                  "prompts": {
+                    "cards": "ability.base.reimu.prompt.extra_card"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.reimu.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.reimu.description",
+    "groups": [
+      {
+        "displayText": "spell.base.reimu.group.seal",
+        "effects": [
+          {
+            "effectType": "core.switch",
+            "params": {
+              "on": "choice",
+              "choose": "sealed",
+              "options": [ "Danmaku", "Dodge", "Invocation", "Item" ],
+              "optionLabels": {
+                "Danmaku": "spell.base.reimu.option.danmaku",
+                "Dodge": "spell.base.reimu.option.dodge",
+                "Invocation": "spell.base.reimu.option.invocation",
+                "Item": "spell.base.reimu.option.item"
+              },
+              "prompts": {
+                "sealed": "spell.base.reimu.prompt.sealed"
+              },
+              "cases": {
+                "Danmaku": [
+                  { "effectType": "core.blockcardtype", "params": { "type": "Danmaku", "duration": "UntilControllerTurn" } }
+                ],
+                "Dodge": [
+                  { "effectType": "core.blockcardtype", "params": { "type": "Dodge", "duration": "UntilControllerTurn" } }
+                ],
+                "Invocation": [
+                  { "effectType": "core.blockcardtype", "params": { "type": "Invocation", "duration": "UntilControllerTurn" } }
+                ],
+                "Item": [
+                  { "effectType": "core.blockcardtype", "params": { "type": "Item", "duration": "UntilControllerTurn" } }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.reimu.group.attack",
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

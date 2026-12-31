@@ -1,0 +1,47 @@
+{
+  "chapters": { "incidents": { "order": 50 } },
+  "lessons": {
+    "incidents": {
+      "chapter": "incidents", "order": 10,
+      "table": {
+        "expansions": ["Base"], "seed": 51, "step": "base.main", "incident": "base.crossing_to_higan",
+        "decks": { "IncidentDeck": ["base.spring_snow"], "MainDeck": ["base.grimoire:Summer"] },
+        "seats": [
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.shoot:Spring", "base.graze:Winter"] },
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.power:Summer"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "life": 1, "hand": ["base.power:Autumn", "base.grimoire:Autumn"] },
+          { "character": "base.sanae", "role": "base.ex_boss", "hand": ["base.graze:Winter", "base.graze:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "incident", "point": ["incident"] },
+        { "say": "rule", "point": ["P3", "range"] },
+        { "say": "shoot", "do": ["base.shoot", "P3"] },
+        { "say": "resolved", "point": ["deck:IncidentDiscardPile"], "when": ["settled"] },
+        { "say": "end", "do": ["pass"] },
+        { "say": "next", "point": ["incident"], "when": ["P2", "settled"] }
+      ]
+    },
+    "resolving": {
+      "chapter": "incidents", "order": 20,
+      "table": {
+        "expansions": ["Base"], "seed": 52, "step": "base.main", "incident": "base.spring_snow",
+        "decks": { "IncidentDeck": ["base.endless_party", "base.lily_white", "base.overdrive"], "MainDeck": ["base.grimoire:Summer"] },
+        "seats": [
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.shoot:Spring", "base.master_plan", "base.spiritual_attack:Autumn"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.power:Summer", "base.shoot:Winter"] },
+          { "character": "base.cirno", "role": "base.ex_boss", "hand": ["base.graze:Summer", "base.graze:Winter"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.graze:Autumn", "base.shoot:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "snow", "point": ["incident"] },
+        { "say": "collect", "do": ["base.shoot", "P2"] },
+        { "say": "counted", "point": ["incident"], "when": ["settled"] },
+        { "say": "plan", "do": ["base.master_plan", "IncidentDeck", "*"] },
+        { "say": "free", "when": ["settled"], "do": ["base.spiritual_attack", "P2"] },
+        { "say": "done", "point": ["deck:IncidentDeck"], "when": ["settled"] }
+      ]
+    }
+  }
+}

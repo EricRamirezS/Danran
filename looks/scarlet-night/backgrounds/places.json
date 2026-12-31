@@ -1,0 +1,8 @@
+{
+  "backgrounds": [
+    // Every place outside a game. The table keeps its own places.
+    { "when": { "place": ["menu", "tables", "room", "saves", "packages", "workshop"] }, "file": "backgrounds/red-moon.jpg", "air": "bats", "fade": 1.6 },
+    // One incident of the game, by its id.
+    { "when": { "incident": "base.scarlet_weather_rhapsody" }, "file": "backgrounds/red-moon.jpg", "air": "bats", "fade": 2.4 }
+  ]
+}

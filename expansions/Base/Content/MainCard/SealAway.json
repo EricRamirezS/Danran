@@ -1,0 +1,40 @@
+{
+  "id": "base.seal_away",
+  "name": "card.base.seal_away.name",
+  "cardTypes": [
+    "Action",
+    "Danmaku"
+  ],
+  "pointValue": 2,
+  "deckId": "MainDeck",
+  "description": "card.base.seal_away.description",
+  "copiesBySeason": {
+    "Summer": 1,
+    "Autumn": 1,
+    "Spring": 1,
+    "Winter": 1
+  },
+  "groups": [
+    {
+      "effects": [
+        {
+          "effectType": "core.forcediscarditem",
+          "params": {
+            "target": "another",
+            "targetObject": "Item"
+          }
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "effectType": "core.attack",
+          "params": {
+            "target": "shared"
+          }
+        }
+      ]
+    }
+  ]
+}

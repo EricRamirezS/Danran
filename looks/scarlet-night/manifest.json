@@ -1,0 +1,11 @@
+{
+  "id": "example.scarlet-night",
+  "name": "Scarlet Night",
+  "author": "Danran",
+  "version": "1.0",
+  "description": "An example: the evening belongs to the people of a red mansion. New places, new lines for four characters in English and Spanish, a heavier spear and night colours.",
+  "preview": "preview.jpg",
+  "presentationApi": "1.0",
+  "game": ">=1.0",
+  "priority": 10
+}

@@ -1,0 +1,110 @@
+{
+  "events": [{"on": "attack.begins", "when": {"owner": "base.marisa", "source": "spellcard"}, "play": {"animation": "spark"}}],
+  "animations": {
+    "spark": {
+      "seconds": 2.7,
+      "hit": 0.46,
+      "layers": [
+        { "kind": "sound", "sound": "spark.charge" },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.24, "radius": [[0, 240], [1, 16]], "width": [[0, 1], [1, 6]], "alpha": [[0, 0], [0.4, 0.9], [1, 0.3]], "color": "#ffe14d" },
+        { "kind": "ring", "at": "source", "from": 0.1, "to": 0.34, "radius": [[0, 240], [1, 16]], "width": [[0, 1], [1, 6]], "alpha": [[0, 0], [0.4, 0.9], [1, 0.3]], "color": "#4dc3ff" },
+        { "kind": "ring", "at": "source", "from": 0.2, "to": 0.44, "radius": [[0, 240], [1, 16]], "width": [[0, 1], [1, 6]], "alpha": [[0, 0], [0.4, 0.9], [1, 0.3]], "color": "#c05cff" },
+        { "kind": "glow", "at": "source", "from": 0, "to": 0.46, "radius": [[0, 10], [1, 150]], "alpha": [[0, 0], [0.3, 0.8], [1, 1]], "color": "#fff0a8" },
+        { "kind": "beam", "from": 0.08, "to": 0.46, "width": [[0, 0], [0.2, 8], [1, 16]], "length": [[0, 0], [0.3, 1.2], [1, 8]], "alpha": [[0, 0.4], [1, 0.9]], "colors": ["#ffe14d", "#ffffff"] },
+        { "kind": "sound", "from": 0.45, "sound": "spark" },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.0 - floor(t * 1.6 + 0.0)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.0 - floor(t * 1.6 + 0.0)), 1 - (t * 1.6 + 0.0 - floor(t * 1.6 + 0.0)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#ff3b50", "#ff7584"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.143 - floor(t * 1.6 + 0.143)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.143 - floor(t * 1.6 + 0.143)), 1 - (t * 1.6 + 0.143 - floor(t * 1.6 + 0.143)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#ff8a1f", "#ffad62"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.286 - floor(t * 1.6 + 0.286)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.286 - floor(t * 1.6 + 0.286)), 1 - (t * 1.6 + 0.286 - floor(t * 1.6 + 0.286)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#ffd91f", "#ffe462"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.429 - floor(t * 1.6 + 0.429)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.429 - floor(t * 1.6 + 0.429)), 1 - (t * 1.6 + 0.429 - floor(t * 1.6 + 0.429)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#35d765", "#71e393"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.571 - floor(t * 1.6 + 0.571)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.571 - floor(t * 1.6 + 0.571)), 1 - (t * 1.6 + 0.571 - floor(t * 1.6 + 0.571)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#25aef7", "#66c6f9"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.714 - floor(t * 1.6 + 0.714)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.714 - floor(t * 1.6 + 0.714)), 1 - (t * 1.6 + 0.714 - floor(t * 1.6 + 0.714)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#4a58ff", "#808aff"]
+        },
+        {
+          "kind": "beam",
+          "from": 0.45,
+          "to": 1,
+          "side": "((t * 1.6 + 0.857 - floor(t * 1.6 + 0.857)) - 0.5) * 380 * min(1, t * 9) * (1 - pow(t, 6))",
+          "width": "76 * min(1, 5 * min((t * 1.6 + 0.857 - floor(t * 1.6 + 0.857)), 1 - (t * 1.6 + 0.857 - floor(t * 1.6 + 0.857)))) * min(1, t * 9) * (1 - pow(t, 6))",
+          "mouth": 430,
+          "length": 8,
+          "alpha": [[0, 0.8], [0.85, 0.8], [1, 0]],
+          "colors": ["#b13dff", "#c877ff"]
+        },
+        { "kind": "beam", "from": 0.45, "to": 1, "width": "140 * min(1, t * 9) * (1 - pow(t, 6)) + 8 * sin(t * 90) * (1 - t)", "mouth": 430, "length": 8, "alpha": [[0, 1], [0.85, 1], [1, 0]], "colors": ["#fff6d8", "#ffffff"] },
+        { "kind": "glow", "at": "source", "from": 0.45, "to": 1, "radius": "250 * (1 - pow(t, 4)) + 16 * sin(t * 70)", "alpha": [[0, 1], [0.8, 0.9], [1, 0]], "color": "#cfe6ff" },
+        { "kind": "glow", "at": "source", "from": 0.45, "to": 1, "radius": "120 * (1 - pow(t, 4)) + 9 * sin(t * 55)", "alpha": [[0, 1], [0.85, 1], [1, 0]], "color": "#ffffff" },
+        { "kind": "glow", "at": "target", "from": 0.46, "to": 1, "radius": [[0, 90], [0.15, 230], [1, 170]], "alpha": [[0, 0.8], [0.75, 0.6], [1, 0]], "color": "#ffd0f0" },
+        { "kind": "particles", "at": "source", "particles": "spark.stars", "from": 0.46 },
+        { "kind": "particles", "at": "target", "particles": "spark.stars", "from": 0.5 },
+        { "kind": "flash", "from": 0.45, "to": 0.62, "alpha": [[0, 0.32], [1, 0]], "color": "#fffbe6" },
+        { "kind": "shake", "from": 0.45, "to": 0.97, "amount": [[0, 20], [0.7, 13], [1, 0]] }
+      ]
+    }
+  },
+  "particles": {
+    "spark.stars": { "shape": "star", "colors": ["#ff4d5e", "#ff9a3d", "#ffe14d", "#5fe07a", "#4dc3ff", "#5a6bff", "#c05cff"], "count": 36, "size": 16, "sizeSpread": 0.6, "seconds": 1.5, "speed": 620, "speedSpread": 0.6, "spread": 360, "spin": 5 }
+  },
+  "sounds": {
+    "spark.charge": { "files": ["audio/sfx/spark-charge.ogg"], "pitch": [0.98, 1.02] },
+    "spark": { "files": ["audio/sfx/spark.ogg"], "volume": 0.8, "pitch": [0.98, 1.02] }
+  }
+}

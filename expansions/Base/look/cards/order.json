@@ -1,0 +1,13 @@
+{
+  "theme": {
+    "numbers": {
+      "deck.MainDeck": 1,
+      "deck.IncidentDeck": 2,
+      "order.role.Heroine": 1,
+      "order.role.StageBoss": 2,
+      "order.role.ExtraBoss": 3,
+      "order.role.Partner": 4,
+      "order.role.Rival": 5
+    }
+  }
+}

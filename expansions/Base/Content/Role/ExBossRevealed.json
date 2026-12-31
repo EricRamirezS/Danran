@@ -1,0 +1,33 @@
+{
+  "id": "base.ex_boss_revealed",
+  "roleType": "ExtraBoss",
+  "roleName": "role.base.ex_boss_revealed.name",
+  "description": "role.base.ex_boss_revealed.description",
+  "copies": 1,
+  "players": 0,
+  "season": "Winter",
+  "team": "extraboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "MaxLife": 1,
+        "MaxHandSize": 1,
+        "DrawStepExtraCards": 1
+      }
+    }
+  ]
+}

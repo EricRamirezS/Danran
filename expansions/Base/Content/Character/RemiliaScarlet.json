@@ -1,0 +1,46 @@
+{
+  "id": "base.remilia",
+  "name": "character.base.remilia.name",
+  "shortName": "character.base.remilia.short_name",
+  "description": "character.base.remilia.ability",
+  "season": "Autumn",
+  "abilities": [
+    {
+      "abilityId": "base.remilia.dodge_draw",
+      "displayText": "ability.base.remilia.dodge_draw",
+      "abilityType": "Triggered",
+      "triggerEvent": "DodgeSucceeded",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": {
+          "role": "actor"
+        }
+      },
+      "effects": [
+        {
+          "effectType": "core.drawcards",
+          "parameters": {
+            "count": "1",
+            "target": "Self"
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.remilia.name",
+    "spellCardType": "Action",
+    "canBeCanceled": false,
+    "description": "spell.base.remilia.description",
+    "effects": [
+      {
+        "effectType": "core.attack",
+        "params": {
+          "isAvoidable": "false",
+          "ignoreRange": "true"
+        }
+      }
+    ]
+  }
+}

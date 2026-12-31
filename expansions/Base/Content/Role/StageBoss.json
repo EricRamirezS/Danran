@@ -1,0 +1,19 @@
+{
+  "id": "base.stage_boss",
+  "roleType": "StageBoss",
+  "roleName": "role.base.stage_boss.name",
+  "description": "role.base.stage_boss.description",
+  "copies": 3,
+  "players": 4,
+  "season": "Autumn",
+  "team": "stageboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  }
+}

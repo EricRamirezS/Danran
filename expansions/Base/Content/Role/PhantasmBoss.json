@@ -1,0 +1,45 @@
+{
+  "id": "base.phantasm_boss",
+  "roleType": "ExtraBoss",
+  "roleName": "role.base.phantasm_boss.name",
+  "description": "role.base.phantasm_boss.description",
+  "copies": 1,
+  "players": 4,
+  "season": "Winter",
+  "team": "extraboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  },
+  "revealRequirements": [
+    {
+      "requirementType": "PlayersDefeatedAtLeast",
+      "parameters": {
+        "count": "1"
+      }
+    },
+    {
+      "requirementType": "AnyTime"
+    }
+  ],
+  "onRevealEffects": [
+    {
+      "effectType": "core.replacerole",
+      "parameters": {
+        "role": "base.true_phantasm_boss"
+      }
+    },
+    {
+      "effectType": "core.gainlife"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "base.master_plan",
+  "name": "card.base.master_plan.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.master_plan.description",
+  "copiesBySeason": {
+    "Autumn": 1
+  },
+  "groups": [
+    {
+      "effects": [
+        {
+          "effectType": "core.resolveincident"
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "effectType": "core.scryandreorder",
+          "params": {
+            "count": "3",
+            "chooseDeck": "true"
+          }
+        }
+      ]
+    }
+  ]
+}

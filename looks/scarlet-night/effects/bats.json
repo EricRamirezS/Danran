@@ -1,0 +1,14 @@
+{
+  "shapes": {
+    // Points go from -1 to 1. A part without a colour takes the colour of whoever uses the shape.
+    "bat": {
+      "parts": [
+        { "points": [[0, -0.18], [0.25, -0.6], [0.95, -0.72], [0.62, -0.4], [0.72, -0.12], [0.36, -0.14], [0.26, 0.16], [0, 0.34], [-0.26, 0.16], [-0.36, -0.14], [-0.72, -0.12], [-0.62, -0.4], [-0.95, -0.72], [-0.25, -0.6]] }
+      ]
+    }
+  },
+  "particles": {
+    "bats": { "shape": "bat", "colors": ["#1a0a14", "#3a1024"], "count": 12, "size": 15, "sizeSpread": 0.5, "speed": 70, "speedSpread": 0.5, "direction": -24, "sway": 26, "spin": 0.15, "alpha": 0.85, "depth": 0.6 },
+    "bats.burst": { "shape": "bat", "colors": ["#ff3d55", "#7a1030"], "count": 22, "size": 13, "sizeSpread": 0.5, "seconds": 1.1, "speed": 360, "speedSpread": 0.6, "spread": 360, "gravity": -120, "spin": 2 }
+  }
+}

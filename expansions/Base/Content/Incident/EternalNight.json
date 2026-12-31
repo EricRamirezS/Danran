@@ -1,0 +1,31 @@
+{
+  "id": "base.eternal_night",
+  "name": "card.base.eternal_night.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.eternal_night.description",
+  "copiesBySeason": {
+    "Autumn": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "DanmakuLimitDisabled"
+    }
+  ],
+  "onIncidentStepEffects": [
+    {
+      "effectType": "core.collectincidentcard",
+      "params": {
+        "count": "1"
+      }
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectcardtype",
+      "params": {
+        "cardType": "Danmaku",
+        "count": 12
+      }
+    }
+  ]
+}

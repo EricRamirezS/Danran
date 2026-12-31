@@ -1,0 +1,41 @@
+{
+  "id": "base.cirno",
+  "name": "character.base.cirno.name",
+  "shortName": "character.base.cirno.short_name",
+  "description": "character.base.cirno.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.cirno.range",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": { "Range": 2 }
+        },
+        {
+          "effectType": "base.near_players_out_of_range"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.cirno.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.cirno.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.attack"
+          },
+          {
+            "effectType": "core.skipnextturn",
+            "params": { "target": "shared" }
+          }
+        ]
+      }
+    ]
+  }
+}

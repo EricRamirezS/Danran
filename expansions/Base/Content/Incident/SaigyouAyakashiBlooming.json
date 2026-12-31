@@ -1,0 +1,13 @@
+{
+  "id": "base.saigyou_ayakashi_blooming",
+  "name": "card.base.saigyou_ayakashi_blooming.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.saigyou_ayakashi_blooming.description",
+  "copiesBySeason": { "Spring": 1 },
+  "onIncidentStepEffects": [
+    { "effectType": "core.selfdamage", "parameters": { "amount": "1" } }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectseason", "params": { "season": "Winter", "count": 6 } }
+  ]
+}

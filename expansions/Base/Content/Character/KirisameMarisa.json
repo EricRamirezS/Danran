@@ -1,0 +1,60 @@
+{
+  "id": "base.marisa",
+  "name": "character.base.marisa.name",
+  "shortName": "character.base.marisa.short_name",
+  "description": "character.base.marisa.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.marisa.take_item",
+      "displayText": "ability.base.marisa.take_item",
+      "abilityType": "Triggered",
+      "triggerEvent": "DrawStepStarting",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": {
+          "role": "actor"
+        }
+      },
+      "effects": [
+        {
+          "effectType": "core.applymodifier",
+          "params": {
+            "modifierKey": "DrawStepExtraCards",
+            "modifierValue": "-1",
+            "duration": "UntilEndOfCurrentTurn"
+          }
+        },
+        {
+          "effectType": "core.transferitem",
+          "params": {
+            "target": "another",
+            "targetObject": "Item",
+            "prompts": { "item": "ability.base.marisa.prompt.item" }
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.marisa.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.marisa.description",
+    "effects": [
+      {
+        "effectType": "core.attack",
+        "params": {
+          "amount": {
+            "source": "cardsMatching",
+            "filter": { "cardType": "Powerup" },
+            "zones": [ "items" ],
+            "plus": 1
+          },
+          "prompts": { "target": "spell.base.marisa.prompt.target" }
+        }
+      }
+    ]
+  }
+}

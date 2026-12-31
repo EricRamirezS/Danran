@@ -1,0 +1,25 @@
+{
+  "id": "base.shoot",
+  "name": "card.base.shoot.name",
+  "cardTypes": [
+    "Action",
+    "Danmaku"
+  ],
+  "pointValue": 1,
+  "deckId": "MainDeck",
+  "description": "card.base.shoot.description",
+  "copiesBySeason": {
+    "Autumn": 6,
+    "Spring": 6,
+    "Summer": 6,
+    "Winter": 6
+  },
+  "effects": [
+    {
+      "effectType": "base.shoot_range"
+    },
+    {
+      "effectType": "core.attack"
+    }
+  ]
+}

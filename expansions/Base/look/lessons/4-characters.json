@@ -1,0 +1,91 @@
+{
+  "chapters": { "characters": { "order": 40 } },
+  "lessons": {
+    "character": {
+      "chapter": "characters", "order": 5,
+      "table": {
+        "expansions": ["Base"], "seed": 43, "step": "base.main",
+        "seats": [
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.bomb:Winter", "base.graze:Winter"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.shoot:Spring", "base.graze:Spring"] },
+          { "character": "base.marisa", "role": "base.ex_boss", "hand": ["base.shoot:Summer", "base.power:Summer"] },
+          { "character": "base.aya", "role": "base.stage_boss", "hand": ["base.graze:Autumn", "base.power:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "choose", "card": "base.cirno" },
+        { "say": "name", "card": "base.cirno", "point": ["part:name", "part:season"] },
+        { "say": "ability", "card": "base.cirno", "point": ["part:ability"] },
+        { "say": "spellcard", "card": "base.cirno", "point": ["part:spellcard"] },
+        { "say": "effect", "card": "base.cirno", "point": ["part:effect"] },
+        { "say": "types", "card": "base.cirno", "point": ["part:types"] },
+        { "say": "expansion", "card": "base.cirno", "point": ["part:expansion"] },
+        { "say": "manual", "card": "base.cirno", "point": ["part:illustration"] }
+      ]
+    },
+    "abilities": {
+      "chapter": "characters", "order": 10,
+      "table": {
+        "expansions": ["Base"], "seed": 41, "step": "base.main",
+        "seats": [
+          { "character": "base.nitori", "role": "base.stage_boss", "hand": ["base.power:Winter", "base.graze:Spring"], "items": ["base.power:Spring"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.shoot:Summer", "base.power:Summer"] },
+          { "character": "base.remilia", "role": "base.ex_boss", "hand": ["base.graze:Winter", "base.grimoire:Autumn"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.graze:Autumn"] }
+        ]
+      },
+      "steps": [
+        { "say": "ability", "point": ["P1"] },
+        { "say": "always", "point": ["P4"] },
+        { "say": "trigger", "point": ["P3"] },
+        { "say": "activate", "do": ["base.nitori.discard_item", "base.power"] },
+        { "say": "drawn", "point": ["hand"], "when": ["settled"] }
+      ]
+    },
+    "spellcards": {
+      "chapter": "characters", "order": 20,
+      "table": {
+        "expansions": ["Base"], "seed": 42, "step": "base.main",
+        "decks": { "MainDeck": ["base.graze:Autumn", "base.shoot:Winter", "base.grimoire:Summer"] },
+        "seats": [
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.bomb:Summer", "base.spiritual_attack:Spring", "base.shoot:Summer"], "items": ["base.power:Spring", "base.power:Winter"] },
+          { "character": "base.cirno", "role": "base.ex_boss", "life": 3, "hand": ["base.power:Summer", "base.shoot:Winter"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.graze:Spring", "base.power:Autumn"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.graze:Winter"] }
+        ]
+      },
+      "steps": [
+        { "say": "spell", "point": ["P1"] },
+        { "say": "invocation", "point": ["base.bomb", "base.spiritual_attack"] },
+        { "say": "bomb", "do": ["base.bomb", "P2"] },
+        { "say": "defeated", "point": ["P2"], "when": ["settled"] },
+        { "say": "limit", "point": ["limits"] },
+        { "say": "reaction" }
+      ]
+    },
+    "skip": {
+      "chapter": "characters", "order": 30,
+      "table": {
+        "expansions": ["Base"], "seed": 44, "step": "base.main", "incident": "base.crossing_to_higan",
+        "seats": [
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.bomb:Winter", "base.spiritual_attack:Winter"] },
+          { "character": "base.nitori", "role": "base.ex_boss", "hand": ["base.power:Autumn", "base.shoot:Autumn"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.power:Spring", "base.shoot:Spring"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.shoot:Summer"] }
+        ]
+      },
+      "steps": [
+        { "say": "freeze", "card": "base.cirno", "point": ["part:effect"] },
+        { "say": "bomb", "do": ["base.bomb", "P3"] },
+        { "say": "end", "when": ["settled"], "do": ["pass"] },
+        { "say": "skipped", "point": ["P3"], "when": ["P4"] },
+        { "say": "start", "point": ["steps"] },
+        { "say": "again", "when": ["P1", "base.main"], "do": ["base.spiritual_attack", "P3"] },
+        { "say": "row", "point": ["P3"], "when": ["settled"] },
+        { "say": "go", "do": ["pass"] },
+        { "say": "plays", "point": ["P3"], "when": ["P3", "base.main"] },
+        { "say": "chosen", "card": "base.meiling", "point": ["part:ability"] }
+      ]
+    }
+  }
+}

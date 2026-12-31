@@ -1,0 +1,47 @@
+{
+  "id": "base.melee",
+  "name": "card.base.melee.name",
+  "cardTypes": [
+    "Action",
+    "Danmaku"
+  ],
+  "pointValue": 2,
+  "deckId": "MainDeck",
+  "description": "card.base.melee.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "doesNotCountAgainst": [
+    "Danmaku"
+  ],
+  "groups": [
+    {
+      "effects": [
+        {
+          "effectType": "core.attack",
+          "params": {
+            "ignoreRange": "true"
+          }
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "effectType": "core.copyeffects",
+          "params": {
+            "of": "self",
+            "target": "shared",
+            "displayText": "card.base.melee.copy",
+            "costs": [
+              {
+                "effectType": "core.discardcardoftypecost",
+                "params": { "type": "Danmaku" }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

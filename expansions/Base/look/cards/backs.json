@@ -1,0 +1,8 @@
+{
+  "pictures": [
+    { "slot": "card.back", "file": "cards/back-main.webp" },
+    { "slot": "card.back", "when": {"kind": "incident"}, "file": "cards/back-incident.webp" },
+    { "slot": "card.back", "when": {"kind": "role"}, "file": "cards/back-role.webp" },
+    { "slot": "card.back", "when": {"kind": "character"}, "file": "cards/back-character.webp" }
+  ]
+}

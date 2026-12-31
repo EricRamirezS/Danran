@@ -1,0 +1,90 @@
+{
+  "id": "base.keine",
+  "name": "character.base.keine.name",
+  "shortName": "character.base.keine.short_name",
+  "description": "character.base.keine.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.keine.rewrite_history",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": {
+            "DrawStepExtraCards": 1
+          }
+        },
+        {
+          "effectType": "core.followup",
+          "params": {
+            "after": "drawstep",
+            "effects": [
+              {
+                "effectType": "core.placecardondeck",
+                "params": {
+                  "position": "Choose"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.keine.name",
+    "spellCardType": "Reaction",
+    "canBeCanceled": true,
+    "description": "spell.base.keine.description",
+    "triggerEvent": "CardPlayed",
+    "triggerRequirement": {
+      "requirementType": "Composite",
+      "parameters": {
+        "operator": "AND"
+      },
+      "subRequirements": [
+        {
+          "requirementType": "EventParticipantIsOther",
+          "parameters": {
+            "role": "actor"
+          }
+        },
+        {
+          "requirementType": "TargetStackItemIs",
+          "parameters": {
+            "types": [ "Action" ]
+          }
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requirements": [
+          {
+            "requirementType": "CanCancelCardType",
+            "parameters": {
+              "canCancelCardTypes": [ "Action" ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectType": "core.cancelcard",
+            "params": {
+              "targetType": [ "Action" ]
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "effects": [
+          {
+            "effectType": "core.attack"
+          }
+        ]
+      }
+    ]
+  }
+}

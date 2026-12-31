@@ -1,0 +1,19 @@
+{
+  "id": "base.crossing_to_higan",
+  "name": "card.base.crossing_to_higan.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.crossing_to_higan.description",
+  "copiesBySeason": {
+    "Autumn": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "IgnoresRange"
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.playerdefeated"
+    }
+  ]
+}

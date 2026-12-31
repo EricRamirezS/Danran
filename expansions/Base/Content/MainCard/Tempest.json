@@ -1,0 +1,23 @@
+{
+  "id": "base.tempest",
+  "name": "card.base.tempest.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.tempest.description",
+  "copiesBySeason": {
+    "Summer": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.discardandredraw",
+      "parameters": {
+        "targets": "AllPlayers",
+        "discard": "Hand",
+        "draw": "3"
+      }
+    }
+  ]
+}

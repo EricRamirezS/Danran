@@ -1,0 +1,51 @@
+{
+  "id": "base.supernatural_border",
+  "name": "card.base.supernatural_border.name",
+  "cardTypes": [
+    "Item",
+    "Defense",
+    "Powerup"
+  ],
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.supernatural_border.description",
+  "copiesBySeason": {
+    "Spring": 2
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.supernatural_border.spring_summer_guard",
+        "displayText": "card.base.supernatural_border.spring_summer_guard",
+        "trigger": "AttackDeclared",
+        "triggerRequirement": {
+          "requirementType": "EventParticipantIsSelf"
+        },
+        "requirements": [
+          {
+            "requirementType": "CauseAvoidable"
+          }
+        ],
+        "effects": [
+          {
+            "effectType": "core.flip",
+            "parameters": {
+              "seasons": "Spring,Summer",
+              "then": [
+                {
+                  "effectType": "core.evade"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

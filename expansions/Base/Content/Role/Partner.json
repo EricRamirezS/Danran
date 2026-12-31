@@ -1,0 +1,57 @@
+{
+  "id": "base.partner",
+  "roleType": "Partner",
+  "roleName": "role.base.partner.name",
+  "description": "role.base.partner.description",
+  "copies": 2,
+  "players": 5,
+  "season": "Spring",
+  "team": "protagonist",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "ExtraBoss",
+        "quantity": "All"
+      }
+    ],
+    "requiredSurvivingRoleTypes": [
+      "Heroine"
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.partner.shared_fate",
+        "displayText": "role.base.shared_fate",
+        "trigger": "PlayerDefeated",
+        "triggerRequirement": {
+          "requirementType": "EventParticipantIsSelf"
+        },
+        "effects": [
+          {
+            "effectType": "core.discardallitems",
+            "params": {
+              "target": "role:Heroine"
+            }
+          },
+          {
+            "effectType": "core.discardtohandsize",
+            "params": {
+              "target": "role:Heroine",
+              "limit": "2",
+              "prompts": {
+                "cards": "role.base.shared_fate.prompt.keep"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

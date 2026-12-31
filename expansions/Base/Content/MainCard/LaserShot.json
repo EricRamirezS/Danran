@@ -1,0 +1,23 @@
+{
+  "id": "base.laser_shot",
+  "name": "card.base.laser_shot.name",
+  "cardTypes": [
+    "Action",
+    "Danmaku"
+  ],
+  "pointValue": 4,
+  "deckId": "MainDeck",
+  "description": "card.base.laser_shot.description",
+  "copiesBySeason": {
+    "Summer": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.attack",
+      "params": {
+        "isAvoidable": "false",
+        "ignoreRange": "true"
+      }
+    }
+  ]
+}

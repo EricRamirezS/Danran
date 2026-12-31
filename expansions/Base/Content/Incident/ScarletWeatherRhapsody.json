@@ -1,0 +1,24 @@
+{
+  "id": "base.scarlet_weather_rhapsody",
+  "name": "card.base.scarlet_weather_rhapsody.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.scarlet_weather_rhapsody.description",
+  "copiesBySeason": { "Summer": 1 },
+  "onIncidentStepEffects": [
+    {
+      "effectType": "core.switch",
+      "params": {
+        "on": "seasonflip",
+        "cases": {
+          "Spring": [ { "effectType": "core.swaphand", "params": { "direction": "Right" } } ],
+          "Summer": [ { "effectType": "core.drawcards", "params": { "count": "1" } } ],
+          "Autumn": [ { "effectType": "core.swaphand", "params": { "direction": "Left" } } ],
+          "Winter": [ { "effectType": "core.discardrandom", "params": { "count": "1" } } ]
+        }
+      }
+    }
+  ],
+  "resolutionConditions": [
+    { "type": "core.collectseasonset", "params": { "countPerSeason": 2 } }
+  ]
+}

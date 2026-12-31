@@ -1,0 +1,27 @@
+{
+  "events": [
+    { "on": "attack.begins", "when": {"card": "base.laser_shot"}, "play": {"animation": "laser"} }
+  ],
+  "animations": {
+    "laser": {
+      "seconds": 1.7,
+      "hit": 0.5,
+      "layers": [
+        { "kind": "sound", "sound": "laser.charge" },
+        { "kind": "beam", "from": 0, "to": 0.5, "width": [[0, 0], [0.1, 9], [1, 14]], "length": [[0, 0], [0.35, 1], [1, 1]], "alpha": [[0, 0.5], [1, 0.95]], "colors": ["#ff3b6b", "#ffd0dc"] },
+        { "kind": "glow", "at": "source", "from": 0, "to": 0.5, "radius": [[0, 10], [1, 80]], "alpha": [[0, 0], [0.3, 0.9], [1, 1]], "color": "#ff6f93" },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.27, "radius": [[0, 130], [1, 12]], "width": [[0, 1], [1, 5]], "alpha": [[0, 0], [0.4, 0.9], [1, 0.4]], "color": "#ffb3c4" },
+        { "kind": "sound", "from": 0.5, "sound": "laser" },
+        { "kind": "beam", "from": 0.5, "to": 1, "width": "120 * min(1, t * 14) * (1 - pow(t, 5)) + 8 * sin(t * 120) * (1 - t)", "length": 8, "alpha": [[0, 1], [0.8, 1], [1, 0]], "colors": ["#ff1f55", "#ffffff"] },
+        { "kind": "glow", "at": "source", "from": 0.5, "to": 1, "radius": "150 * (1 - pow(t, 4)) + 14 * sin(t * 90)", "alpha": [[0, 1], [0.7, 0.9], [1, 0]], "color": "#ff5f88" },
+        { "kind": "glow", "at": "target", "from": 0.5, "to": 1, "radius": [[0, 60], [0.15, 210], [1, 120]], "alpha": [[0, 1], [0.7, 0.7], [1, 0]], "color": "#ff8aa6" },
+        { "kind": "flash", "from": 0.5, "to": 0.72, "alpha": [[0, 0.35], [1, 0]], "color": "#ffd9e2" },
+        { "kind": "shake", "from": 0.5, "to": 0.95, "amount": [[0, 11], [0.6, 6], [1, 0]] }
+      ]
+    }
+  },
+  "sounds": {
+    "laser.charge": { "files": ["audio/sfx/laser-charge-1.ogg"], "pitch": [0.98, 1.03] },
+    "laser": { "files": ["audio/sfx/laser-1.ogg"], "pitch": [0.98, 1.03] }
+  }
+}

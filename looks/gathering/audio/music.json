@@ -1,0 +1,10 @@
+{
+  "music": [
+    { "file": "audio/music/inn.ogg", "loopFrom": 4.5, "volume": 0.8, "fade": 2, "title": "music.title.inn", "origin": "music.ours.figure", "comment": "music.about.inn" },
+    { "when": { "place": "table" }, "medley": "seated", "first": "starter", "volume": 0.8, "fade": 2 },
+    { "when": { "place": "table", "choosing": "true" }, "medley": "nobody", "volume": 0.8, "fade": 2 }
+  ],
+  "themes": [
+    { "file": "audio/themes/anybody.ogg", "from": 0.5, "length": 65.3159, "title": "music.title.anybody", "origin": "music.ours", "comment": "music.about.anybody" }
+  ]
+}

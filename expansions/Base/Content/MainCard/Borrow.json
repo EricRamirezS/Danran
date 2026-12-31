@@ -1,0 +1,24 @@
+{
+  "id": "base.borrow",
+  "name": "card.base.borrow.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 2,
+  "deckId": "MainDeck",
+  "description": "card.base.borrow.description",
+  "copiesBySeason": {
+    "Summer": 1,
+    "Spring": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.transferitem",
+      "params": {
+        "resolvesOnStack": "true",
+        "target": "another",
+        "prompts": { "item": "card.base.borrow.prompt.item" }
+      }
+    }
+  ]
+}

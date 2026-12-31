@@ -1,0 +1,62 @@
+{
+  "id": "base.ex_midboss",
+  "roleType": "Partner",
+  "roleName": "role.base.ex_midboss.name",
+  "description": "role.base.ex_midboss.description",
+  "copies": 1,
+  "players": 5,
+  "season": "Spring",
+  "team": "extraboss",
+  "condition": {
+    "evaluateForDefeatedAllies": true,
+    "defeatedRequirements": [
+      {
+        "roleType": "StageBoss",
+        "quantity": "All"
+      },
+      {
+        "roleType": "Heroine",
+        "quantity": "All"
+      }
+    ]
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.triggered",
+      "params": {
+        "id": "base.ex_midboss.reveal",
+        "displayText": "role.base.ex_midboss.reveal",
+        "trigger": "PlayerDefeated",
+        "beforeVictoryCheck": true,
+        "triggerRequirement": {
+          "requirementType": "Composite",
+          "parameters": {
+            "operator": "AND"
+          },
+          "subRequirements": [
+            {
+              "requirementType": "EventParticipantIsOther"
+            },
+            {
+              "requirementType": "EventParticipantHasRoleType",
+              "parameters": {
+                "roleType": "ExtraBoss"
+              }
+            }
+          ]
+        },
+        "effects": [
+          {
+            "effectType": "core.revealrole"
+          },
+          {
+            "effectType": "core.addroletype",
+            "params": {
+              "roleType": "ExtraBoss"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

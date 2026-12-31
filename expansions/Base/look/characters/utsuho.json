@@ -1,0 +1,73 @@
+{
+  "events": [
+    { "on": "spellcard.activated", "when": {"character": "base.utsuho"}, "play": {"animation": "caution", "sound": "none"} },
+    { "on": "attack.begins", "when": {"owner": "base.utsuho", "source": "spellcard"}, "play": {"animation": "sun"} }
+  ],
+  "animations": {
+    "caution": {
+      "seconds": 2.4,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "caution" },
+        { "kind": "flash", "from": 0, "to": 0.92, "alpha": "0.2 * max(0, sin(t * 6.05 * pi))", "color": "#ff2a00" },
+        { "kind": "strip", "words": "strip.caution", "shape": "radiation", "level": 0.1, "height": [[0, 0], [0.08, 92], [0.88, 92], [1, 0]], "run": "t * -440", "turn": 0, "colors": ["#1a1206e8", "#ffb81c"] },
+        { "kind": "strip", "shape": "hazard", "level": 0.036, "height": [[0, 0], [0.08, 17], [0.88, 17], [1, 0]], "run": "t * 300", "turn": 0, "colors": ["#ffb81c", "#1a1206"] },
+        { "kind": "strip", "shape": "hazard", "level": 0.164, "height": [[0, 0], [0.08, 17], [0.88, 17], [1, 0]], "run": "t * 300", "turn": 0, "colors": ["#ffb81c", "#1a1206"] },
+        { "kind": "strip", "words": "strip.caution", "shape": "radiation", "level": 0.9, "height": [[0, 0], [0.08, 92], [0.88, 92], [1, 0]], "run": "t * 440", "turn": 0, "colors": ["#1a1206e8", "#ffb81c"] },
+        { "kind": "strip", "shape": "hazard", "level": 0.836, "height": [[0, 0], [0.08, 17], [0.88, 17], [1, 0]], "run": "t * -300", "turn": 0, "colors": ["#ffb81c", "#1a1206"] },
+        { "kind": "strip", "shape": "hazard", "level": 0.964, "height": [[0, 0], [0.08, 17], [0.88, 17], [1, 0]], "run": "t * -300", "turn": 0, "colors": ["#ffb81c", "#1a1206"] }
+      ]
+    },
+    "sun": {
+      "seconds": 2.3,
+      "hit": 0.66,
+      "layers": [
+        { "kind": "sound", "sound": "sun.rise" },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.34, "radius": [[0, 260], [1, 30]], "width": [[0, 1], [1, 7]], "alpha": [[0, 0], [0.4, 0.9], [1, 0]], "color": "#ffb84d" },
+        { "kind": "ring", "at": "source", "from": 0.1, "to": 0.36, "radius": [[0, 220], [1, 30]], "width": [[0, 1], [1, 5]], "alpha": [[0, 0], [0.4, 0.8], [1, 0]], "color": "#ffdf8a" },
+        { "kind": "glow", "at": "between", "from": 0, "to": 0.67, "radius": [[0, 20], [0.5, 190], [1, 260]], "alpha": [[0, 0], [0.2, 0.9], [1, 1]], "color": "#ff7a1a", "along": [[0, 0], [0.62, 0], [1, 1]] },
+        { "kind": "shape", "shape": "sun", "at": "between", "from": 0, "to": 0.67, "along": [[0, 0], [0.62, 0], [1, 1]], "scale": [[0, 4], [0.5, 84], [1, 120]], "turn": "t * 5", "alpha": [[0, 0], [0.15, 1], [1, 1]], "color": "#ff8a1f" },
+        { "kind": "sound", "from": 0.66, "sound": "sun.blast" },
+        { "kind": "glow", "at": "target", "from": 0.66, "to": 1, "radius": [[0, 120], [0.2, 460], [1, 560]], "alpha": [[0, 1], [0.5, 0.8], [1, 0]], "color": "#ff7a1a" },
+        { "kind": "glow", "at": "target", "from": 0.66, "to": 0.9, "radius": [[0, 80], [0.25, 240], [1, 120]], "alpha": [[0, 1], [0.5, 1], [1, 0]], "color": "#fff3c4" },
+        { "kind": "ring", "at": "target", "from": 0.66, "to": 0.95, "radius": [[0, 40], [1, 620]], "width": [[0, 26], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#ffd27a" },
+        { "kind": "ring", "at": "target", "from": 0.7, "to": 1, "radius": [[0, 40], [1, 420]], "width": [[0, 14], [1, 1]], "alpha": [[0, 0.9], [1, 0]], "color": "#ff8a1f" },
+        { "kind": "particles", "at": "target", "particles": "embers", "from": 0.66 },
+        { "kind": "flash", "from": 0.66, "to": 0.92, "alpha": [[0, 0.32], [1, 0]], "color": "#ffb84d" },
+        { "kind": "shake", "from": 0.66, "to": 1, "amount": [[0, 20], [0.5, 8], [1, 0]] }
+      ]
+    }
+  },
+  "particles": {
+    "embers": { "shape": "light", "colors": ["#ffd27a", "#ff8a1f", "#ff5a1f"], "count": 44, "size": 15, "sizeSpread": 0.6, "seconds": 1.1, "speed": 520, "speedSpread": 0.6, "spread": 360, "gravity": 120 }
+  },
+  "shapes": {
+    "radiation": {
+      "parts": [
+        { "circle": [0, 0, 0.2] },
+        { "points": [[0.475, 0.823], [0.325, 0.893], [0.165, 0.936], [0.0, 0.95], [-0.165, 0.936], [-0.325, 0.893], [-0.475, 0.823], [-0.15, 0.26], [-0.103, 0.282], [-0.052, 0.295], [0.0, 0.3], [0.052, 0.295], [0.103, 0.282], [0.15, 0.26]] },
+        { "points": [[-0.95, 0.0], [-0.936, -0.165], [-0.893, -0.325], [-0.823, -0.475], [-0.728, -0.611], [-0.611, -0.728], [-0.475, -0.823], [-0.15, -0.26], [-0.193, -0.23], [-0.23, -0.193], [-0.26, -0.15], [-0.282, -0.103], [-0.295, -0.052], [-0.3, 0.0]] },
+        { "points": [[0.475, -0.823], [0.611, -0.728], [0.728, -0.611], [0.823, -0.475], [0.893, -0.325], [0.936, -0.165], [0.95, -0.0], [0.3, -0.0], [0.295, -0.052], [0.282, -0.103], [0.26, -0.15], [0.23, -0.193], [0.193, -0.23], [0.15, -0.26]] }
+      ]
+    },
+    "hazard": { "parts": [{"points": [[-1, 1], [0, -1], [1, -1], [0, 1]]}] },
+    "sun": {
+      "parts": [
+        {
+          "points": [
+            [1.0, 0.0], [0.721, 0.165], [0.901, 0.434], [0.579, 0.461], [0.623, 0.782], [0.321, 0.667], [0.223, 0.975], [0.0, 0.74], [-0.223, 0.975], [-0.321, 0.667],
+            [-0.623, 0.782], [-0.579, 0.461], [-0.901, 0.434], [-0.721, 0.165], [-1.0, 0.0], [-0.721, -0.165], [-0.901, -0.434], [-0.579, -0.461], [-0.623, -0.782], [-0.321, -0.667],
+            [-0.223, -0.975], [-0.0, -0.74], [0.223, -0.975], [0.321, -0.667], [0.623, -0.782], [0.579, -0.461], [0.901, -0.434], [0.721, -0.165]
+          ]
+        },
+        { "circle": [0, 0, 0.72], "color": "#ffd23f" },
+        { "circle": [0, 0, 0.5], "color": "#fffbe0" }
+      ]
+    }
+  },
+  "sounds": {
+    "caution": { "files": ["audio/sfx/caution.ogg"], "pitch": [0.98, 1.02] },
+    "sun.rise": { "files": ["audio/sfx/sun-rise.ogg"], "pitch": [0.98, 1.02] },
+    "sun.blast": { "files": ["audio/sfx/sun-blast.ogg"], "volume": 0.65, "pitch": [0.98, 1.02] }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "base.1up",
+  "name": "card.base.1up.name",
+  "cardTypes": [
+    "Action",
+    "Healing"
+  ],
+  "pointValue": 2,
+  "deckId": "MainDeck",
+  "isSplitCard": true,
+  "secondaryCardTypes": [
+    "Reaction",
+    "Healing"
+  ],
+  "description": "card.base.1up.description",
+  "secondaryDescription": "card.base.1up.secondary_description",
+  "copiesBySeason": {
+    "Winter": 1,
+    "Autumn": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.gainlife",
+      "params": {
+        "target": "any"
+      },
+      "requirement": {
+        "requirementType": "TargetHasMissingLife"
+      }
+    }
+  ],
+  "secondaryPlayRequirements": [
+    {
+      "requirementType": "TriggerReason",
+      "parameters": {
+        "reason": "LifeReachedZero"
+      }
+    },
+    {
+      "requirementType": "TargetLifeAtMost",
+      "parameters": {
+        "value": "0"
+      }
+    }
+  ],
+  "secondaryEffects": [
+    {
+      "effectType": "core.gainlife"
+    }
+  ]
+}

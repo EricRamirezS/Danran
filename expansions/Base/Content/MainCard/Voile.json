@@ -1,0 +1,24 @@
+{
+  "id": "base.voile",
+  "name": "card.base.voile.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 5,
+  "deckId": "MainDeck",
+  "description": "card.base.voile.description",
+  "copiesBySeason": {
+    "Autumn": 1
+  },
+  "effects": [
+    {
+      "effectType": "core.drawcards",
+      "params": {
+        "count": "3"
+      }
+    },
+    {
+      "effectType": "core.placecardondeck"
+    }
+  ]
+}

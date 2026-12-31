@@ -1,0 +1,73 @@
+{
+  "id": "base.satori",
+  "name": "character.base.satori.name",
+  "shortName": "character.base.satori.short_name",
+  "description": "character.base.satori.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.satori.flip",
+      "displayText": "ability.base.satori.flip",
+      "abilityType": "Triggered",
+      "triggerEvent": "AttackDeclared",
+      "isOptional": true,
+      "triggerRequirement": {
+        "requirementType": "EventParticipantIsSelf",
+        "parameters": {
+          "role": "subject"
+        }
+      },
+      "playRequirements": [
+        {
+          "requirementType": "CauseAvoidable"
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.flip",
+          "params": {
+            "seasons": "Winter",
+            "then": [
+              {
+                "effectType": "core.evade"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "abilityId": "base.satori.read_mind",
+      "displayText": "ability.base.satori.read_mind",
+      "abilityType": "Activated",
+      "usageLimit": 1,
+      "usageReset": "OwnerTurn",
+      "playRequirements": [
+        {
+          "requirementType": "AnyTime"
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.viewhand",
+          "params": {
+            "target": "another"
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.satori.name",
+    "spellCardType": "None",
+    "description": "spell.base.satori.description",
+    "effects": [
+      {
+        "effectType": "core.activatespellcard",
+        "params": {
+          "chooseOwner": "true"
+        }
+      }
+    ]
+  }
+}

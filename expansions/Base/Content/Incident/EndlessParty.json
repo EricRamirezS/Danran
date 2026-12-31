@@ -1,0 +1,13 @@
+{
+  "id": "base.endless_party",
+  "name": "card.base.endless_party.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.endless_party.description",
+  "copiesBySeason": { "Spring": 1 },
+  "onIncidentStepEffects": [
+    { "effectType": "core.drawcards", "params": { "target": "everyone", "count": "1" } }
+  ],
+  "resolutionConditions": [
+    { "type": "core.deckreshuffled" }
+  ]
+}

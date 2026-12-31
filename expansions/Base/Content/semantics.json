@@ -1,0 +1,13 @@
+{
+  "cardTypes": {
+    "Danmaku": ["core.card.counts_as_attack"],
+    "Invocation": ["core.card.spell_card_activator", "core.card.playable_in_main_step"],
+    "Action": ["core.card.playable_in_main_step"],
+    // An Item is played by equipping it rather than resolving off the stack.
+    "Item": ["core.card.equip_as_item", "core.card.playable_in_main_step"]
+  },
+  "effectTypes": {
+    // An attack on one player says so itself (ignoreRange); one on everybody never looks at the range.
+    "core.attackallplayers": ["core.effect.ignores_range"]
+  }
+}

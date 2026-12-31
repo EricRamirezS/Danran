@@ -1,0 +1,33 @@
+{
+  "id": "base.party",
+  "name": "card.base.party.name",
+  "cardTypes": [
+    "Action"
+  ],
+  "pointValue": 3,
+  "deckId": "MainDeck",
+  "description": "card.base.party.description",
+  "copiesBySeason": {
+    "Spring": 1
+  },
+  "groups": [
+    {
+      "effects": [
+        {
+          "effectType": "core.distributecards"
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "effectType": "core.drawcards",
+          "params": {
+            "count": "1",
+            "target": "self"
+          }
+        }
+      ]
+    }
+  ]
+}

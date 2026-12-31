@@ -1,0 +1,64 @@
+{
+  "id": "base.utsuho",
+  "name": "character.base.utsuho.name",
+  "shortName": "character.base.utsuho.short_name",
+  "description": "character.base.utsuho.ability",
+  "season": "Summer",
+  "abilities": [
+    {
+      "abilityId": "base.utsuho.discard_activator",
+      "displayText": "ability.base.utsuho.discard_activator",
+      "abilityType": "Activated",
+      "playRequirements": [
+        {
+          "requirementType": "SpellCardLimit"
+        },
+        {
+          "requirementType": "SpellCardTiming"
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "core.discardcards",
+          "params": {
+            "count": "2",
+            "prompts": { "cards": "ability.base.utsuho.prompt.cost" }
+          }
+        },
+        {
+          "effectType": "core.activatespellcard"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.utsuho.name",
+    "spellCardType": "Action",
+    "canBeCanceled": true,
+    "description": "spell.base.utsuho.description",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.multiattack",
+            "params": {
+              "count": "3",
+              "prompts": { "target": "spell.base.utsuho.prompt.target" }
+            }
+          }
+        ]
+      },
+      {
+        "effects": [
+          {
+            "effectType": "core.selfdamage",
+            "params": {
+              "confirm": "true",
+              "prompts": { "confirm": "spell.base.utsuho.prompt.confirm" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

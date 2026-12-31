@@ -1,0 +1,22 @@
+{
+  "id": "base.lily_white",
+  "name": "card.base.lily_white.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.lily_white.description",
+  "copiesBySeason": { "Spring": 1 },
+  "onIncidentStepEffects": [
+    {
+      "effectType": "core.switch",
+      "params": {
+        "on": "seasonflip",
+        "cases": {
+          "Summer": [ { "effectType": "core.resolveincident" } ],
+          "Spring": [ { "effectType": "core.selfdamage", "params": { "amount": "3" } } ]
+        }
+      }
+    }
+  ],
+  "resolutionConditions": [
+    { "type": "core.flipforseason" }
+  ]
+}

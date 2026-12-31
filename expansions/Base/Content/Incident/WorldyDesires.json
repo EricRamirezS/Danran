@@ -1,0 +1,28 @@
+{
+  "id": "base.worldy_desires",
+  "name": "card.base.worldy_desires.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.worldy_desires.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "onManifestEffects": [
+    {
+      "effectType": "core.discardallitems"
+    }
+  ],
+  "inPlayEffects": [
+    {
+      "effectType": "ItemsCannotEnterPlay"
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectcardtype",
+      "params": {
+        "cardType": "Item",
+        "count": 4
+      }
+    }
+  ]
+}

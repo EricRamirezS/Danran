@@ -1,0 +1,47 @@
+{
+  "id": "base.overdrive",
+  "name": "card.base.overdrive.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.overdrive.description",
+  "copiesBySeason": {
+    "Summer": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "core.activatable",
+      "params": {
+        "id": "base.overdrive.life_activate",
+        "displayText": "incident.base.overdrive.life_activate",
+        "target": "everyone",
+        "requirements": [
+          {
+            "requirementType": "SpellCardLimit"
+          },
+          {
+            "requirementType": "SpellCardTiming"
+          }
+        ],
+        "effects": [
+          {
+            "effectType": "core.loselifecost",
+            "params": {
+              "amount": "1"
+            }
+          },
+          {
+            "effectType": "core.activatespellcard"
+          }
+        ]
+      }
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectcardtype",
+      "params": {
+        "cardType": "Dodge",
+        "count": 6
+      }
+    }
+  ]
+}

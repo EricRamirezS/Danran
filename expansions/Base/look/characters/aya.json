@@ -1,0 +1,89 @@
+{
+  "events": [
+    { "on": "spellcard.activated", "when": {"character": "base.aya"}, "play": {"animation": "leaves.in.the.wind"} },
+    { "on": "cards.revealed", "when": {"owner": "base.aya", "source": "spellcard"}, "play": {"animation": "photograph"} },
+    { "on": "attack.begins", "when": {"owner": "base.aya", "source": "spellcard"}, "play": {"animation": "too.fast"} }
+  ],
+  "animations": {
+    "leaves.in.the.wind": {
+      "seconds": 3.0,
+      "hit": 0,
+      "layers": [
+        { "kind": "sound", "sound": "wind.rises" },
+        { "kind": "bullets", "at": "source", "shape": "leaf", "pattern": "whirl", "to": 0.86, "count": 44, "size": 2.1, "colors": ["#e8502e", "#f59a3a", "#c93a2a", "#ffd27a"] },
+        { "kind": "ring", "at": "source", "from": 0.05, "to": 0.45, "radius": [[0, 220], [1, 760]], "width": [[0, 2], [0.4, 5], [1, 1]], "alpha": [[0, 0], [0.3, 0.6], [1, 0]], "color": "#e6fff0" },
+        { "kind": "ring", "at": "source", "from": 0.19, "to": 0.59, "radius": [[0, 220], [1, 760]], "width": [[0, 2], [0.4, 5], [1, 1]], "alpha": [[0, 0], [0.3, 0.6], [1, 0]], "color": "#e6fff0" },
+        { "kind": "ring", "at": "source", "from": 0.33, "to": 0.73, "radius": [[0, 220], [1, 760]], "width": [[0, 2], [0.4, 5], [1, 1]], "alpha": [[0, 0], [0.3, 0.6], [1, 0]], "color": "#e6fff0" }
+      ]
+    },
+    "photograph": {
+      "seconds": 2.0,
+      "hit": 0,
+      "layers": [
+        { "kind": "shape", "shape": "finder", "at": "source", "from": 0.02, "to": 0.86, "scale": [[0, 760], [0.34, 500], [0.42, 520], [1, 520]], "alpha": [[0, 0], [0.15, 0.95], [0.85, 0.95], [1, 0]], "color": "#ffffff" },
+        { "kind": "glow", "at": "source", "from": 0.42, "to": 0.72, "radius": [[0, 300], [1, 620]], "alpha": [[0, 0.9], [1, 0]], "color": "#ffffff" },
+        { "kind": "sound", "from": 0.42, "sound": "shutter" },
+        { "kind": "flash", "from": 0.42, "to": 0.64, "alpha": [[0, 0.5], [1, 0]], "color": "#ffffff" }
+      ]
+    },
+    "too.fast": {
+      "seconds": 2.0,
+      "hit": 0.72,
+      "layers": [
+        { "kind": "sound", "sound": "wind.rises" },
+        { "kind": "bullets", "at": "source", "shape": "leaf", "pattern": "whirl.near", "to": 0.62, "count": 26, "size": 1.5, "colors": ["#e8502e", "#f59a3a", "#c93a2a", "#ffd27a"] },
+        { "kind": "ring", "at": "source", "from": 0, "to": 0.6, "radius": [[0, 200], [1, 60]], "width": [[0, 1], [1, 5]], "alpha": [[0, 0], [0.4, 0.7], [1, 0.2]], "color": "#e6fff0" },
+        { "kind": "sound", "from": 0.63, "sound": "gust" },
+        { "kind": "trail", "from": 0.62, "to": 0.84, "along": "t * 2.2", "side": 0, "width": 46, "length": 0.9, "alpha": [[0, 0.8], [0.6, 0.7], [1, 0]], "colors": ["#e6fff0", "#ffffff"] },
+        { "kind": "shape", "shape": "wind.edge", "from": 0.62, "to": 0.78, "along": "t * 1.7", "side": [[0, 0], [0.6, 0], [1, 0]], "scale": [[0, 60], [0.6, 150], [1, 170]], "alpha": [[0, 0.2], [0.3, 0.95], [0.6, 0.9], [1, 0]], "color": "#9fe8c0" },
+        { "kind": "shape", "shape": "wind.edge", "from": 0.645, "to": 0.805, "along": "t * 1.7", "side": [[0, 70], [0.6, 10], [1, -20]], "scale": [[0, 60], [0.6, 150], [1, 170]], "alpha": [[0, 0.2], [0.3, 0.95], [0.6, 0.9], [1, 0]], "color": "#9fe8c0" },
+        { "kind": "shape", "shape": "wind.edge", "from": 0.67, "to": 0.83, "along": "t * 1.7", "side": [[0, -70], [0.6, -10], [1, 20]], "scale": [[0, 60], [0.6, 150], [1, 170]], "alpha": [[0, 0.2], [0.3, 0.95], [0.6, 0.9], [1, 0]], "color": "#9fe8c0" },
+        { "kind": "particles", "at": "target", "particles": "aya.leaves", "from": 0.72 },
+        { "kind": "ring", "at": "target", "from": 0.72, "to": 0.95, "radius": [[0, 20], [1, 280]], "width": [[0, 8], [1, 1]], "alpha": [[0, 1], [1, 0]], "color": "#e6fff0" },
+        { "kind": "shake", "from": 0.72, "to": 0.88, "amount": [[0, 9], [1, 0]] }
+      ]
+    }
+  },
+  "patterns": {
+    "whirl": { "perRow": 11, "side": "sin((u + 1) * 2.856 + row * 0.7 + t * 5.5) * (6 + 9 * t + 1.6 * sin(i * 2.4))", "ahead": "cos((u + 1) * 2.856 + row * 0.7 + t * 5.5) * (4 + 6 * t + 1.4 * sin(i * 1.7))", "delay": "row * 0.13" },
+    "whirl.near": { "perRow": 13, "side": "sin((u + 1) * 2.9 + row + t * 9) * (3.4 - 1.4 * t + 0.6 * sin(i * 2.4))", "ahead": "cos((u + 1) * 2.9 + row + t * 9) * (2.6 - 1.2 * t + 0.5 * sin(i * 1.7))", "delay": "row * 0.2" }
+  },
+  "particles": {
+    "aya.leaves": { "shape": "leaf", "colors": ["#e8502e", "#f59a3a", "#c93a2a", "#ffd27a"], "count": 34, "size": 22, "sizeSpread": 0.4, "seconds": 1.1, "speed": 620, "speedSpread": 0.6, "spread": 360, "sway": 16, "spin": 7 }
+  },
+  "shapes": {
+    "finder": {
+      "parts": [
+        { "points": [[-1.0, -0.26], [-1.0, -0.42], [-0.8, -0.42]], "width": 0.022 },
+        { "points": [[1.0, -0.26], [1.0, -0.42], [0.8, -0.42]], "width": 0.022 },
+        { "points": [[1.0, 0.26], [1.0, 0.42], [0.8, 0.42]], "width": 0.022 },
+        { "points": [[-1.0, 0.26], [-1.0, 0.42], [-0.8, 0.42]], "width": 0.022 },
+        { "points": [[-0.07, 0], [0.07, 0]], "width": 0.012 },
+        { "points": [[0, -0.07], [0, 0.07]], "width": 0.012 }
+      ]
+    },
+    "leaf": {
+      "parts": [
+        { "points": [[1.15, 0], [0.62, 0.2], [0.72, 0.62], [0.2, 0.42], [-0.12, 0.86], [-0.3, 0.36], [-0.72, 0.42], [-0.55, 0.06], [-1.1, 0.05], [-1.1, -0.05], [-0.55, -0.06], [-0.72, -0.42], [-0.3, -0.36], [-0.12, -0.86], [0.2, -0.42], [0.72, -0.62], [0.62, -0.2]] },
+        { "points": [[-0.9, 0], [0.85, 0]], "width": 0.06, "color": "#ffffff99" }
+      ]
+    },
+    "wind.edge": {
+      "parts": [
+        {
+          "points": [
+            [0.315, -0.949], [0.479, -0.878], [0.627, -0.779], [0.756, -0.655], [0.86, -0.51], [0.937, -0.35], [0.984, -0.178], [1.0, 0.0], [0.984, 0.178], [0.937, 0.35],
+            [0.86, 0.51], [0.756, 0.655], [0.627, 0.779], [0.479, 0.878], [0.315, 0.949], [0.175, 0.883], [0.277, 0.816], [0.369, 0.724], [0.448, 0.609], [0.513, 0.475],
+            [0.561, 0.325], [0.59, 0.165], [0.6, 0.0], [0.59, -0.165], [0.561, -0.325], [0.513, -0.475], [0.448, -0.609], [0.369, -0.724], [0.277, -0.816], [0.175, -0.883]
+          ]
+        },
+        { "points": [[0.315, -0.949], [0.479, -0.878], [0.627, -0.779], [0.756, -0.655], [0.86, -0.51], [0.937, -0.35], [0.984, -0.178], [1.0, 0.0], [0.984, 0.178], [0.937, 0.35], [0.86, 0.51], [0.756, 0.655], [0.627, 0.779], [0.479, 0.878], [0.315, 0.949]], "width": 0.05, "color": "#ffffff" }
+      ]
+    }
+  },
+  "sounds": {
+    "wind.rises": { "files": ["audio/sfx/wind-rises.ogg"], "pitch": [0.98, 1.02] },
+    "shutter": { "files": ["audio/sfx/shutter.ogg"], "volume": 0.9, "pitch": [0.98, 1.02] },
+    "gust": { "files": ["audio/sfx/gust.ogg"], "volume": 0.85, "pitch": [0.98, 1.02] }
+  }
+}

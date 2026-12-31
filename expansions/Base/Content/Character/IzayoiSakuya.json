@@ -1,0 +1,54 @@
+{
+  "id": "base.sakuya",
+  "name": "character.base.sakuya.name",
+  "shortName": "character.base.sakuya.short_name",
+  "description": "character.base.sakuya.ability",
+  "season": "Winter",
+  "abilities": [
+    {
+      "abilityId": "base.sakuya.extra_danmaku",
+      "abilityType": "Passive",
+      "effects": [
+        {
+          "effectType": "core.modifier",
+          "params": {
+            "DanmakuLimit": 2
+          }
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.sakuya.name",
+    "spellCardType": "Reaction",
+    "canBeCanceled": true,
+    "description": "spell.base.sakuya.description",
+    "triggerEvent": "AttackDeclared",
+    "groups": [
+      {
+        "effects": [
+          {
+            "effectType": "core.evade"
+          },
+          {
+            "effectType": "core.attack",
+            "params": {
+              "ignoreRange": "true",
+              "target": "source"
+            }
+          }
+        ]
+      },
+      {
+        "effects": [
+          {
+            "effectType": "core.blockcardtype",
+            "params": {
+              "type": "Action"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "danmaku.gathering",
+  "name": "A Gathering in Gensokyou",
+  "author": "Danran",
+  "version": "1.0",
+  "description": "The game's own look and sound. It answers whatever no other package does. Recordings: Sonatina Symphonic Orchestra by Mattias Westlund (CC Sampling Plus 1.0), Salamander Grand Piano by Alexander Holm (CC BY 3.0), Arvedi Auditorium by Miotello et al. (CC BY 4.0).",
+  "preview": "preview.jpg",
+  "presentationApi": "1.8",
+  "game": ">=1.0",
+  "priority": -1000
+}

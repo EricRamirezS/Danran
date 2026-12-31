@@ -1,0 +1,68 @@
+{
+  "chapters": { "attack": { "order": 20 } },
+  "lessons": {
+    "attack": {
+      "chapter": "attack", "order": 10,
+      "table": {
+        "expansions": ["Base"], "seed": 21, "step": "base.main",
+        "decks": { "MainDeck": ["base.graze:Autumn"] },
+        "seats": [
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.shoot:Summer", "base.shoot:Autumn", "base.melee"] },
+          { "character": "base.cirno", "role": "base.ex_boss", "hand": ["base.power:Winter", "base.1up:Autumn"] },
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.graze:Spring", "base.power:Spring"] },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.graze:Summer", "base.power:Summer"] }
+        ]
+      },
+      "steps": [
+        { "say": "danmaku", "point": ["base.shoot"] },
+        { "say": "shoot", "do": ["base.shoot", "P2"] },
+        { "say": "hit", "point": ["P2"], "when": ["settled"] },
+        { "say": "limit", "point": ["limits"] },
+        { "say": "melee", "do": ["base.melee", "P3"] },
+        { "say": "after", "point": ["limits"], "when": ["settled"] }
+      ]
+    },
+    "range": {
+      "chapter": "attack", "order": 20,
+      "table": {
+        "expansions": ["Base"], "seed": 22, "step": "base.main",
+        "seats": [
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.power:Spring", "base.shoot:Spring", "base.shoot:Summer", "base.shoot:Winter"] },
+          { "character": "base.marisa", "role": "base.stage_boss", "hand": ["base.power:Winter", "base.1up:Autumn"] },
+          { "character": "base.meiling", "role": "base.ex_boss", "hand": ["base.power:Summer", "base.grimoire:Autumn"] },
+          { "character": "base.sanae", "role": "base.stage_boss", "hand": ["base.power:Autumn", "base.borrow:Summer"], "items": ["base.focus:Summer"] }
+        ]
+      },
+      "steps": [
+        { "say": "distance", "point": ["P2", "P3"] },
+        { "say": "range", "point": ["range"] },
+        { "say": "power", "do": ["base.power"] },
+        { "say": "far", "when": ["settled"], "do": ["base.shoot", "P3"] },
+        { "say": "focus", "point": ["P4"], "when": ["settled"] },
+        { "say": "discard", "do": ["base.shoot", "P4", "base.shoot"] },
+        { "say": "circle", "point": ["players"], "when": ["settled"] }
+      ]
+    },
+    "avoid": {
+      "chapter": "attack", "order": 30,
+      "table": {
+        "expansions": ["Base"], "seed": 23, "turn": "P4", "step": "base.main",
+        "seats": [
+          { "character": "base.reimu", "role": "base.heroine", "shown": true, "hand": ["base.graze:Spring", "base.graze:Winter", "base.shoot:Spring"] },
+          { "character": "base.sanae", "role": "base.partner", "life": 1, "hand": ["base.power:Winter", "base.shoot:Summer"], "shown": true },
+          { "character": "base.meiling", "role": "base.stage_boss", "hand": ["base.power:Summer", "base.grimoire:Autumn"] },
+          { "character": "base.cirno", "role": "base.stage_boss", "hand": ["base.shoot:Winter", "base.melee", "base.laser_shot"] }
+        ]
+      },
+      "steps": [
+        { "say": "attack", "point": ["P4"], "by": "P4", "do": ["base.shoot", "P1"] },
+        { "say": "graze", "do": ["base.graze"] },
+        { "say": "avoided", "when": ["settled"] },
+        { "say": "friend", "point": ["P2"], "by": "P4", "do": ["base.melee", "P2"] },
+        { "say": "behalf", "do": ["base.graze", "base.shoot"] },
+        { "say": "saved", "point": ["P2"], "when": ["settled"] },
+        { "say": "laser" }
+      ]
+    }
+  }
+}

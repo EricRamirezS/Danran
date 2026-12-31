@@ -1,0 +1,26 @@
+{
+  "id": "base.spring_snow",
+  "name": "card.base.spring_snow.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.spring_snow.description",
+  "copiesBySeason": {
+    "Winter": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "Ban",
+      "params": {
+        "category": "ActivateSpellCard"
+      }
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectseason",
+      "params": {
+        "season": "Spring",
+        "count": 6
+      }
+    }
+  ]
+}

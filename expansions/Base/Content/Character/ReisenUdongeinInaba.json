@@ -1,0 +1,114 @@
+{
+  "id": "base.reisen",
+  "name": "character.base.reisen.name",
+  "shortName": "character.base.reisen.short_name",
+  "description": "character.base.reisen.ability",
+  "season": "Autumn",
+  "abilities": [
+    {
+      "abilityId": "base.reisen.extra_attack",
+      "displayText": "ability.base.reisen.extra_attack",
+      "abilityType": "Triggered",
+      "triggerEvent": "DodgeSucceeded",
+      "isOptional": true,
+      "usageLimit": 1,
+      "usageReset": "PerSource",
+      "triggerRequirement": {
+        "requirementType": "Composite",
+        "parameters": {
+          "operator": "AND"
+        },
+        "subRequirements": [
+          {
+            "requirementType": "EventParticipantIsSelf",
+            "parameters": {
+              "role": "answered"
+            }
+          },
+          {
+            "requirementType": "TargetStackItemFrom",
+            "parameters": {
+              "origins": [
+                "card",
+                "spellcard"
+              ]
+            }
+          },
+          {
+            "requirementType": "AdditionalAttackTargetExists"
+          }
+        ]
+      },
+      "effects": [
+        {
+          "effectType": "core.attackadditionaltarget"
+        }
+      ]
+    }
+  ],
+  "spellCard": {
+    "name": "spell.base.reisen.name",
+    "spellCardType": "Reaction",
+    "canBeCanceled": true,
+    "description": "spell.base.reisen.description",
+    "triggerEvent": "CardPlayed",
+    "triggerRequirement": {
+      "requirementType": "Composite",
+      "parameters": {
+        "operator": "AND"
+      },
+      "subRequirements": [
+        {
+          "requirementType": "EventParticipantIsOther",
+          "parameters": {
+            "role": "actor"
+          }
+        },
+        {
+          "requirementType": "TargetStackItemIs",
+          "parameters": {
+            "types": [
+              "Danmaku",
+              "SpellCardActivation"
+            ]
+          }
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requirements": [
+          {
+            "requirementType": "CanCancelCardType",
+            "parameters": {
+              "canCancelCardTypes": [
+                "Danmaku",
+                "SpellCardActivation"
+              ]
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectType": "core.cancelcard",
+            "params": {
+              "targetType": [
+                "Danmaku",
+                "SpellCardActivation"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "isOptional": true,
+        "displayText": "spell.base.reisen.group.copy",
+        "effects": [
+          {
+            "effectType": "core.copyeffects"
+          }
+        ]
+      }
+    ]
+  }
+}

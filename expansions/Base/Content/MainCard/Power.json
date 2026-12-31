@@ -1,0 +1,31 @@
+{
+  "id": "base.power",
+  "name": "card.base.power.name",
+  "cardTypes": [
+    "Item",
+    "Powerup"
+  ],
+  "effects": [
+    {
+      "effectType": "core.equipitem"
+    }
+  ],
+  "pointValue": 2,
+  "deckId": "MainDeck",
+  "description": "card.base.power.description",
+  "inPlayEffects": [
+    {
+      "effectType": "core.modifier",
+      "params": {
+        "Range": 1,
+        "DanmakuLimit": 1
+      }
+    }
+  ],
+  "copiesBySeason": {
+    "Summer": 1,
+    "Spring": 2,
+    "Autumn": 1,
+    "Winter": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "base.voyage_to_makai",
+  "name": "card.base.voyage_to_makai.name",
+  "deckId": "IncidentDeck",
+  "description": "card.base.voyage_to_makai.description",
+  "copiesBySeason": {
+    "Spring": 1
+  },
+  "inPlayEffects": [
+    {
+      "effectType": "Ban",
+      "params": {
+        "category": "GainLife"
+      }
+    }
+  ],
+  "resolutionConditions": [
+    {
+      "type": "core.collectseason",
+      "params": {
+        "season": "Autumn",
+        "count": 6
+      }
+    }
+  ]
+}

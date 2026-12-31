@@ -1,0 +1,7 @@
+{
+  "4": { "Heroine": 1, "StageBoss": 2, "ExtraBoss": 1 },
+  "5": { "Heroine": 1, "Partner": 1, "StageBoss": 2, "ExtraBoss": 1 },
+  "6": { "Heroine": 1, "Partner": 1, "StageBoss": 3, "ExtraBoss": 1 },
+  "7": { "Heroine": 1, "Partner": 2, "StageBoss": 3, "ExtraBoss": 1 },
+  "8": { "Heroine": 1, "Partner": 2, "StageBoss": 3, "ExtraBoss": 1, "Rival": 1 }
+}

@@ -1,0 +1,220 @@
+{
+  "dialogue": [
+    { "when": {"character": "base.alice"}, "lines": {
+      "turn": ["voice.base.alice.turn.1", "voice.base.alice.turn.2"],
+      "attack": ["voice.base.alice.attack.1", "voice.base.alice.attack.2"],
+      "hit": ["voice.base.alice.hit.1", "voice.base.alice.hit.2"],
+      "dodge": ["voice.base.alice.dodge.1", "voice.base.alice.dodge.2"],
+      "spell": ["voice.base.alice.spell.1"],
+      "out": ["voice.base.alice.out.1"],
+      "win": ["voice.base.alice.win.1"]
+    } },
+    { "when": {"character": "base.aya"}, "lines": {
+      "turn": ["voice.base.aya.turn.1", "voice.base.aya.turn.2"],
+      "attack": ["voice.base.aya.attack.1", "voice.base.aya.attack.2"],
+      "hit": ["voice.base.aya.hit.1", "voice.base.aya.hit.2"],
+      "dodge": ["voice.base.aya.dodge.1", "voice.base.aya.dodge.2"],
+      "spell": ["voice.base.aya.spell.1"],
+      "out": ["voice.base.aya.out.1"],
+      "win": ["voice.base.aya.win.1"]
+    } },
+    { "when": {"character": "base.byakuren"}, "lines": {
+      "turn": ["voice.base.byakuren.turn.1", "voice.base.byakuren.turn.2"],
+      "attack": ["voice.base.byakuren.attack.1", "voice.base.byakuren.attack.2"],
+      "hit": ["voice.base.byakuren.hit.1", "voice.base.byakuren.hit.2"],
+      "dodge": ["voice.base.byakuren.dodge.1", "voice.base.byakuren.dodge.2"],
+      "spell": ["voice.base.byakuren.spell.1"],
+      "out": ["voice.base.byakuren.out.1"],
+      "win": ["voice.base.byakuren.win.1"]
+    } },
+    { "when": {"character": "base.cirno"}, "lines": {
+      "turn": ["voice.base.cirno.turn.1", "voice.base.cirno.turn.2"],
+      "attack": ["voice.base.cirno.attack.1", "voice.base.cirno.attack.2"],
+      "hit": ["voice.base.cirno.hit.1", "voice.base.cirno.hit.2"],
+      "dodge": ["voice.base.cirno.dodge.1", "voice.base.cirno.dodge.2"],
+      "spell": ["voice.base.cirno.spell.1"],
+      "out": ["voice.base.cirno.out.1"],
+      "win": ["voice.base.cirno.win.1"]
+    } },
+    { "when": {"character": "base.eirin"}, "lines": {
+      "turn": ["voice.base.eirin.turn.1", "voice.base.eirin.turn.2"],
+      "attack": ["voice.base.eirin.attack.1", "voice.base.eirin.attack.2"],
+      "hit": ["voice.base.eirin.hit.1", "voice.base.eirin.hit.2"],
+      "dodge": ["voice.base.eirin.dodge.1", "voice.base.eirin.dodge.2"],
+      "spell": ["voice.base.eirin.spell.1"],
+      "out": ["voice.base.eirin.out.1"],
+      "win": ["voice.base.eirin.win.1"]
+    } },
+    { "when": {"character": "base.futo"}, "lines": {
+      "turn": ["voice.base.futo.turn.1", "voice.base.futo.turn.2"],
+      "attack": ["voice.base.futo.attack.1", "voice.base.futo.attack.2"],
+      "hit": ["voice.base.futo.hit.1", "voice.base.futo.hit.2"],
+      "dodge": ["voice.base.futo.dodge.1", "voice.base.futo.dodge.2"],
+      "spell": ["voice.base.futo.spell.1"],
+      "out": ["voice.base.futo.out.1"],
+      "win": ["voice.base.futo.win.1"]
+    } },
+    { "when": {"character": "base.keine"}, "lines": {
+      "turn": ["voice.base.keine.turn.1", "voice.base.keine.turn.2"],
+      "attack": ["voice.base.keine.attack.1", "voice.base.keine.attack.2"],
+      "hit": ["voice.base.keine.hit.1", "voice.base.keine.hit.2"],
+      "dodge": ["voice.base.keine.dodge.1", "voice.base.keine.dodge.2"],
+      "spell": ["voice.base.keine.spell.1"],
+      "out": ["voice.base.keine.out.1"],
+      "win": ["voice.base.keine.win.1"]
+    } },
+    { "when": {"character": "base.marisa"}, "lines": {
+      "turn": ["voice.base.marisa.turn.1", "voice.base.marisa.turn.2"],
+      "attack": ["voice.base.marisa.attack.1", "voice.base.marisa.attack.2"],
+      "hit": ["voice.base.marisa.hit.1", "voice.base.marisa.hit.2"],
+      "dodge": ["voice.base.marisa.dodge.1", "voice.base.marisa.dodge.2"],
+      "spell": ["voice.base.marisa.spell.1"],
+      "out": ["voice.base.marisa.out.1"],
+      "win": ["voice.base.marisa.win.1"]
+    } },
+    { "when": {"character": "base.meiling"}, "lines": {
+      "turn": ["voice.base.meiling.turn.1", "voice.base.meiling.turn.2"],
+      "attack": ["voice.base.meiling.attack.1", "voice.base.meiling.attack.2"],
+      "hit": ["voice.base.meiling.hit.1", "voice.base.meiling.hit.2"],
+      "dodge": ["voice.base.meiling.dodge.1", "voice.base.meiling.dodge.2"],
+      "spell": ["voice.base.meiling.spell.1"],
+      "out": ["voice.base.meiling.out.1"],
+      "win": ["voice.base.meiling.win.1"]
+    } },
+    { "when": {"character": "base.miko"}, "lines": {
+      "turn": ["voice.base.miko.turn.1", "voice.base.miko.turn.2"],
+      "attack": ["voice.base.miko.attack.1", "voice.base.miko.attack.2"],
+      "hit": ["voice.base.miko.hit.1", "voice.base.miko.hit.2"],
+      "dodge": ["voice.base.miko.dodge.1", "voice.base.miko.dodge.2"],
+      "spell": ["voice.base.miko.spell.1"],
+      "out": ["voice.base.miko.out.1"],
+      "win": ["voice.base.miko.win.1"]
+    } },
+    { "when": {"character": "base.nitori"}, "lines": {
+      "turn": ["voice.base.nitori.turn.1", "voice.base.nitori.turn.2"],
+      "attack": ["voice.base.nitori.attack.1", "voice.base.nitori.attack.2"],
+      "hit": ["voice.base.nitori.hit.1", "voice.base.nitori.hit.2"],
+      "dodge": ["voice.base.nitori.dodge.1", "voice.base.nitori.dodge.2"],
+      "spell": ["voice.base.nitori.spell.1"],
+      "out": ["voice.base.nitori.out.1"],
+      "win": ["voice.base.nitori.win.1"]
+    } },
+    { "when": {"character": "base.patchouli"}, "lines": {
+      "turn": ["voice.base.patchouli.turn.1", "voice.base.patchouli.turn.2"],
+      "attack": ["voice.base.patchouli.attack.1", "voice.base.patchouli.attack.2"],
+      "hit": ["voice.base.patchouli.hit.1", "voice.base.patchouli.hit.2"],
+      "dodge": ["voice.base.patchouli.dodge.1", "voice.base.patchouli.dodge.2"],
+      "spell": ["voice.base.patchouli.spell.1"],
+      "out": ["voice.base.patchouli.out.1"],
+      "win": ["voice.base.patchouli.win.1"]
+    } },
+    { "when": {"character": "base.reimu"}, "lines": {
+      "turn": ["voice.base.reimu.turn.1", "voice.base.reimu.turn.2"],
+      "attack": ["voice.base.reimu.attack.1", "voice.base.reimu.attack.2"],
+      "hit": ["voice.base.reimu.hit.1", "voice.base.reimu.hit.2"],
+      "dodge": ["voice.base.reimu.dodge.1", "voice.base.reimu.dodge.2"],
+      "spell": ["voice.base.reimu.spell.1"],
+      "out": ["voice.base.reimu.out.1"],
+      "win": ["voice.base.reimu.win.1"]
+    } },
+    { "when": {"character": "base.reisen"}, "lines": {
+      "turn": ["voice.base.reisen.turn.1", "voice.base.reisen.turn.2"],
+      "attack": ["voice.base.reisen.attack.1", "voice.base.reisen.attack.2"],
+      "hit": ["voice.base.reisen.hit.1", "voice.base.reisen.hit.2"],
+      "dodge": ["voice.base.reisen.dodge.1", "voice.base.reisen.dodge.2"],
+      "spell": ["voice.base.reisen.spell.1"],
+      "out": ["voice.base.reisen.out.1"],
+      "win": ["voice.base.reisen.win.1"]
+    } },
+    { "when": {"character": "base.remilia"}, "lines": {
+      "turn": ["voice.base.remilia.turn.1", "voice.base.remilia.turn.2"],
+      "attack": ["voice.base.remilia.attack.1", "voice.base.remilia.attack.2"],
+      "hit": ["voice.base.remilia.hit.1", "voice.base.remilia.hit.2"],
+      "dodge": ["voice.base.remilia.dodge.1", "voice.base.remilia.dodge.2"],
+      "spell": ["voice.base.remilia.spell.1"],
+      "out": ["voice.base.remilia.out.1"],
+      "win": ["voice.base.remilia.win.1"]
+    } },
+    { "when": {"character": "base.sakuya"}, "lines": {
+      "turn": ["voice.base.sakuya.turn.1", "voice.base.sakuya.turn.2"],
+      "attack": ["voice.base.sakuya.attack.1", "voice.base.sakuya.attack.2"],
+      "hit": ["voice.base.sakuya.hit.1", "voice.base.sakuya.hit.2"],
+      "dodge": ["voice.base.sakuya.dodge.1", "voice.base.sakuya.dodge.2"],
+      "spell": ["voice.base.sakuya.spell.1"],
+      "out": ["voice.base.sakuya.out.1"],
+      "win": ["voice.base.sakuya.win.1"]
+    } },
+    { "when": {"character": "base.sanae"}, "lines": {
+      "turn": ["voice.base.sanae.turn.1", "voice.base.sanae.turn.2"],
+      "attack": ["voice.base.sanae.attack.1", "voice.base.sanae.attack.2"],
+      "hit": ["voice.base.sanae.hit.1", "voice.base.sanae.hit.2"],
+      "dodge": ["voice.base.sanae.dodge.1", "voice.base.sanae.dodge.2"],
+      "spell": ["voice.base.sanae.spell.1"],
+      "out": ["voice.base.sanae.out.1"],
+      "win": ["voice.base.sanae.win.1"]
+    } },
+    { "when": {"character": "base.satori"}, "lines": {
+      "turn": ["voice.base.satori.turn.1", "voice.base.satori.turn.2"],
+      "attack": ["voice.base.satori.attack.1", "voice.base.satori.attack.2"],
+      "hit": ["voice.base.satori.hit.1", "voice.base.satori.hit.2"],
+      "dodge": ["voice.base.satori.dodge.1", "voice.base.satori.dodge.2"],
+      "spell": ["voice.base.satori.spell.1"],
+      "out": ["voice.base.satori.out.1"],
+      "win": ["voice.base.satori.win.1"]
+    } },
+    { "when": {"character": "base.suika"}, "lines": {
+      "turn": ["voice.base.suika.turn.1", "voice.base.suika.turn.2"],
+      "attack": ["voice.base.suika.attack.1", "voice.base.suika.attack.2"],
+      "hit": ["voice.base.suika.hit.1", "voice.base.suika.hit.2"],
+      "dodge": ["voice.base.suika.dodge.1", "voice.base.suika.dodge.2"],
+      "spell": ["voice.base.suika.spell.1"],
+      "out": ["voice.base.suika.out.1"],
+      "win": ["voice.base.suika.win.1"]
+    } },
+    { "when": {"character": "base.tenshi"}, "lines": {
+      "turn": ["voice.base.tenshi.turn.1", "voice.base.tenshi.turn.2"],
+      "attack": ["voice.base.tenshi.attack.1", "voice.base.tenshi.attack.2"],
+      "hit": ["voice.base.tenshi.hit.1", "voice.base.tenshi.hit.2"],
+      "dodge": ["voice.base.tenshi.dodge.1", "voice.base.tenshi.dodge.2"],
+      "spell": ["voice.base.tenshi.spell.1"],
+      "out": ["voice.base.tenshi.out.1"],
+      "win": ["voice.base.tenshi.win.1"]
+    } },
+    { "when": {"character": "base.utsuho"}, "lines": {
+      "turn": ["voice.base.utsuho.turn.1", "voice.base.utsuho.turn.2"],
+      "attack": ["voice.base.utsuho.attack.1", "voice.base.utsuho.attack.2"],
+      "hit": ["voice.base.utsuho.hit.1", "voice.base.utsuho.hit.2"],
+      "dodge": ["voice.base.utsuho.dodge.1", "voice.base.utsuho.dodge.2"],
+      "spell": ["voice.base.utsuho.spell.1"],
+      "out": ["voice.base.utsuho.out.1"],
+      "win": ["voice.base.utsuho.win.1"]
+    } },
+    { "when": {"character": "base.youmu"}, "lines": {
+      "turn": ["voice.base.youmu.turn.1", "voice.base.youmu.turn.2"],
+      "attack": ["voice.base.youmu.attack.1", "voice.base.youmu.attack.2"],
+      "hit": ["voice.base.youmu.hit.1", "voice.base.youmu.hit.2"],
+      "dodge": ["voice.base.youmu.dodge.1", "voice.base.youmu.dodge.2"],
+      "spell": ["voice.base.youmu.spell.1"],
+      "out": ["voice.base.youmu.out.1"],
+      "win": ["voice.base.youmu.win.1"]
+    } },
+    { "when": {"character": "base.yukari"}, "lines": {
+      "turn": ["voice.base.yukari.turn.1", "voice.base.yukari.turn.2"],
+      "attack": ["voice.base.yukari.attack.1", "voice.base.yukari.attack.2"],
+      "hit": ["voice.base.yukari.hit.1", "voice.base.yukari.hit.2"],
+      "dodge": ["voice.base.yukari.dodge.1", "voice.base.yukari.dodge.2"],
+      "spell": ["voice.base.yukari.spell.1"],
+      "out": ["voice.base.yukari.out.1"],
+      "win": ["voice.base.yukari.win.1"]
+    } },
+    { "when": {"character": "base.yuuka"}, "lines": {
+      "turn": ["voice.base.yuuka.turn.1", "voice.base.yuuka.turn.2"],
+      "attack": ["voice.base.yuuka.attack.1", "voice.base.yuuka.attack.2"],
+      "hit": ["voice.base.yuuka.hit.1", "voice.base.yuuka.hit.2"],
+      "dodge": ["voice.base.yuuka.dodge.1", "voice.base.yuuka.dodge.2"],
+      "spell": ["voice.base.yuuka.spell.1"],
+      "out": ["voice.base.yuuka.out.1"],
+      "win": ["voice.base.yuuka.win.1"]
+    } }
+  ]
+}

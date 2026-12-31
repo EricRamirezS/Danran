@@ -1,0 +1,7 @@
+{
+  "name": "Base",
+  "version": "1.0",
+  "plugin": "Danmaku.Content.Pack.PackPlugin, Danmaku.Content.Pack",
+  "requires": [],
+  "content": "Content"
+}
