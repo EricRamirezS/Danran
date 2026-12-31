@@ -3,7 +3,7 @@
 *Last changed: 31 December 2026*
 
 Danran is a free, unofficial fan client for the card game Danmaku!!, made by one person ("I" below) and not by a company.
-In short: **no accounts, no ads, no analytics, no tracking, and nothing is sold.** The game only sends what playing online, updating itself and showing
+In short: **no accounts, no ads, no analytics or tracking of mine, and nothing is sold.** The game only sends what playing online, updating itself and showing
 your game in Discord need.
 
 ## What stays on your device
@@ -34,10 +34,15 @@ The chat is gone when the room closes.
 **Updates.** When it starts, the game asks GitHub whether there is a newer version, and downloads it from there. GitHub sees your IP address, as with any
 download ([GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)). You can turn this off in the settings.
 
-**Discord.** In versions that have it, if Discord is running and *Show my game in Discord* is on, the game tells the Discord app on your device what you are doing: that you are in a menu,
+**Discord.** In versions that have it (Windows), if Discord is running and *Show my game in Discord* is on, the game tells the Discord app on your device what you are doing: that you are in a menu,
 in a room or in a game, your character once everybody can see it, the turn, the Incident, how many people are at the table and since when. It never tells it your
-role, your hand, or the code, name or password of a room. Discord then shows it on your profile to whoever your Discord settings allow, under
-[Discord's privacy policy](https://discord.com/privacy). The game does not read your Discord account, your friends or your messages. You can turn this off in the settings of the game or of Discord.
+role, your hand, or the name or password of a room. Discord then shows it on your profile to whoever your Discord settings allow, under
+[Discord's privacy policy](https://discord.com/privacy). The game does not read your Discord account, your friends or your messages.
+So that you can invite friends from Discord, the game also gives it the code of your room while the room is on the online list, has a free seat and has not begun. Discord
+does not show the code: it hands it to whoever you or somebody else at the table invites or lets in, and the game goes to that room when you take such an invitation yourself.
+To start the game for an invitation, Discord's library writes down in Windows where the game is; the uninstaller takes that away.
+This is done by a library Discord makes for games. While it works it also connects to Discord's own servers, which see your IP address and that this game is running; what else it sends them is
+Discord's to say. It does nothing while Discord is not running or the setting is off. You can turn this off in the settings of the game; Discord has a setting of its own for it.
 
 **AI players.** If you connect an AI agent to a table yourself, whatever that agent sees at the table goes to whoever provides it, under their terms.
 
