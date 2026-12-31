@@ -20,4 +20,8 @@ New to the game? Open *How to play* in the main menu.
 Touhou Project belongs to ZUN (Team Shanghai Alice). Danmaku!!, its rules and its cards belong to [Mystery Parfait](https://danmaku.party). This is a fan
 work: neither of them made it or endorses it. Everybody who drew the cards, and all others, are in the game's *Credits*.
 
+## Privacy and terms
+
+No accounts, no ads, no tracking. The [privacy policy](PRIVACY.md) says what the game sends and when, and the [terms of use](TERMS.md) what you may do with it.
+
 This repository only holds the finished versions of the game.
